@@ -1,24 +1,24 @@
 {
   "source": "GA4 Data API",
   "account": "web — property 353202736",
-  "range": "90 days to yesterday",
-  "fetchedAt": "2026-12-02T16:53:31.307Z",
-  "rowCount": 91,
+  "range": "2 days to yesterday",
+  "fetchedAt": "2026-12-03T15:35:02.138Z",
+  "rowCount": 3,
   "conversionRate": "purchases ÷ sessions, computed here so the definition is explicit rather than inherited from a GA4 metric.",
   "retention": "Standard GA4 keeps event data 14 months maximum. Nothing can backfill beyond that.",
   "note": "Appbrew's own dashboard has overstated revenue 16–18% against Shopify. Shopify remains authoritative for money.",
   "totals": {
-    "sessions": 3698077,
-    "users": 3228590,
-    "addToCarts": 92939,
-    "checkouts": 27943,
-    "purchases": 12788,
-    "revenue": 260226287.30639607,
-    "conversionRate": 0.0034580134486112647,
-    "cartRate": 0.02513171034567425,
-    "cartToCheckout": 0.3006595724077083,
-    "checkoutToPurchase": 0.4576459220556132,
-    "aov": 20349.256123427906
+    "sessions": 87644,
+    "users": 82323,
+    "addToCarts": 1131,
+    "checkouts": 320,
+    "purchases": 273,
+    "revenue": 6703809.400602001,
+    "conversionRate": 0.0031148738076765096,
+    "cartRate": 0.012904477203231254,
+    "cartToCheckout": 0.28293545534924847,
+    "checkoutToPurchase": 0.853125,
+    "aov": 24556.07839048352
   },
   "daily": [
     {
@@ -3089,169 +3089,156 @@
     },
     {
       "date": "2026-12-02",
-      "sessions": 23898,
-      "users": 22634,
-      "addToCarts": 284,
-      "checkouts": 86,
-      "purchases": 83,
-      "revenue": 1927114.000072,
-      "conversionRate": 0.0034730939827600634,
-      "cartRate": 0.011883839651853712,
-      "cartToCheckout": 0.3028169014084507,
-      "checkoutToPurchase": 0.9651162790697675,
-      "aov": 23218.240964722892
+      "sessions": 33872,
+      "users": 32203,
+      "addToCarts": 441,
+      "checkouts": 121,
+      "purchases": 101,
+      "revenue": 2334364.000102,
+      "conversionRate": 0.0029818138875767597,
+      "cartRate": 0.013019603212092584,
+      "cartToCheckout": 0.2743764172335601,
+      "checkoutToPurchase": 0.8347107438016529,
+      "aov": 23112.51485249505
+    },
+    {
+      "date": "2026-12-03",
+      "sessions": 20183,
+      "users": 18646,
+      "addToCarts": 273,
+      "checkouts": 72,
+      "purchases": 65,
+      "revenue": 1511537.0004140001,
+      "conversionRate": 0.0032205321310013377,
+      "cartRate": 0.013526234950205619,
+      "cartToCheckout": 0.26373626373626374,
+      "checkoutToPurchase": 0.9027777777777778,
+      "aov": 23254.415390984617
     }
   ],
   "streams": [
     {
       "stream": "Shop Mul Mul - GA4",
-      "sessions": 3698077,
-      "users": 3228590,
-      "addToCarts": 92939,
-      "checkouts": 27943,
-      "purchases": 12788,
-      "revenue": 260226287.3063961,
-      "conversionRate": 0.0034580134486112647,
-      "cartRate": 0.02513171034567425,
-      "cartToCheckout": 0.3006595724077083,
-      "checkoutToPurchase": 0.4576459220556132,
-      "aov": 20349.25612342791
+      "sessions": 87644,
+      "users": 82323,
+      "addToCarts": 1131,
+      "checkouts": 320,
+      "purchases": 273,
+      "revenue": 6703809.400602001,
+      "conversionRate": 0.0031148738076765096,
+      "cartRate": 0.012904477203231254,
+      "cartToCheckout": 0.28293545534924847,
+      "checkoutToPurchase": 0.853125,
+      "aov": 24556.07839048352
     }
   ],
   "channels": [
     {
-      "channel": "Organic Shopping",
-      "sessions": 1576968,
-      "purchases": 1666,
-      "revenue": 32343670.101127,
-      "conversionRate": 0.001056457708716981
+      "channel": "Direct",
+      "sessions": 35990,
+      "purchases": 26,
+      "revenue": 707575.000117,
+      "conversionRate": 0.0007224228952486802
     },
     {
-      "channel": "Direct",
-      "sessions": 744574,
-      "purchases": 2684,
-      "revenue": 50265388.80088001,
-      "conversionRate": 0.0036047458009546398
+      "channel": "Organic Shopping",
+      "sessions": 26288,
+      "purchases": 19,
+      "revenue": 463150.000141,
+      "conversionRate": 0.0007227632379793061
     },
     {
       "channel": "Organic Social",
-      "sessions": 480075,
-      "purchases": 755,
-      "revenue": 14566425.001356997,
-      "conversionRate": 0.0015726709368327864
-    },
-    {
-      "channel": "Cross-network",
-      "sessions": 244789,
-      "purchases": 235,
-      "revenue": 4700484.999646999,
-      "conversionRate": 0.0009600104579862657
-    },
-    {
-      "channel": "Organic Search",
-      "sessions": 216675,
-      "purchases": 796,
-      "revenue": 15431368.499413997,
-      "conversionRate": 0.0036737048575054805
-    },
-    {
-      "channel": "Paid Search",
-      "sessions": 122737,
-      "purchases": 623,
-      "revenue": 12550633.002185004,
-      "conversionRate": 0.0050758939846989905
+      "sessions": 7056,
+      "purchases": 14,
+      "revenue": 338150.000111,
+      "conversionRate": 0.001984126984126984
     },
     {
       "channel": "Unassigned",
-      "sessions": 100493,
-      "purchases": 5844,
-      "revenue": 126650290.30213702,
-      "conversionRate": 0.0581533042102435
+      "sessions": 5596,
+      "purchases": 199,
+      "revenue": 4840947.999894001,
+      "conversionRate": 0.03556111508220157
     },
     {
-      "channel": "Paid Shopping",
-      "sessions": 98076,
-      "purchases": 117,
-      "revenue": 2189681.599446,
-      "conversionRate": 0.0011929524042579224
+      "channel": "Organic Search",
+      "sessions": 4316,
+      "purchases": 7,
+      "revenue": 156586.400169,
+      "conversionRate": 0.0016218721037998146
+    },
+    {
+      "channel": "Cross-network",
+      "sessions": 3777,
+      "purchases": 0,
+      "revenue": 0,
+      "conversionRate": 0
+    },
+    {
+      "channel": "Paid Search",
+      "sessions": 2613,
+      "purchases": 8,
+      "revenue": 197400.00017,
+      "conversionRate": 0.0030616150019135095
     },
     {
       "channel": "Referral",
-      "sessions": 94996,
-      "purchases": 54,
-      "revenue": 1274915.0001859998,
-      "conversionRate": 0.000568444987157354
+      "sessions": 1792,
+      "purchases": 0,
+      "revenue": 0,
+      "conversionRate": 0
+    },
+    {
+      "channel": "Paid Shopping",
+      "sessions": 303,
+      "purchases": 0,
+      "revenue": 0,
+      "conversionRate": 0
     },
     {
       "channel": "Paid Social",
-      "sessions": 20378,
-      "purchases": 9,
-      "revenue": 157980.000026,
-      "conversionRate": 0.00044165276278339385
-    },
-    {
-      "channel": "Email",
-      "sessions": 2151,
-      "purchases": 1,
-      "revenue": 24899.999967,
-      "conversionRate": 0.00046490004649000463
+      "sessions": 105,
+      "purchases": 0,
+      "revenue": 0,
+      "conversionRate": 0
     },
     {
       "channel": "AI Assistant",
-      "sessions": 1845,
-      "purchases": 2,
-      "revenue": 27310.000065,
-      "conversionRate": 0.001084010840108401
+      "sessions": 56,
+      "purchases": 0,
+      "revenue": 0,
+      "conversionRate": 0
+    },
+    {
+      "channel": "Email",
+      "sessions": 29,
+      "purchases": 0,
+      "revenue": 0,
+      "conversionRate": 0
     },
     {
       "channel": "Organic Video",
-      "sessions": 963,
+      "sessions": 9,
       "purchases": 0,
       "revenue": 0,
       "conversionRate": 0
     },
     {
       "channel": "SMS",
-      "sessions": 926,
-      "purchases": 2,
-      "revenue": 43239.99996,
-      "conversionRate": 0.0021598272138228943
+      "sessions": 8,
+      "purchases": 0,
+      "revenue": 0,
+      "conversionRate": 0
     },
     {
       "channel": "Mobile Push Notifications",
-      "sessions": 327,
-      "purchases": 0,
-      "revenue": 0,
-      "conversionRate": 0
-    },
-    {
-      "channel": "Display",
-      "sessions": 5,
-      "purchases": 0,
-      "revenue": 0,
-      "conversionRate": 0
-    },
-    {
-      "channel": "Paid Other",
-      "sessions": 5,
+      "sessions": 1,
       "purchases": 0,
       "revenue": 0,
       "conversionRate": 0
     }
   ],
-  "trend": {
-    "firstHalf": {
-      "sessions": 1971075,
-      "purchases": 5783,
-      "conversionRate": 0.0029339319914259985
-    },
-    "secondHalf": {
-      "sessions": 1727002,
-      "purchases": 7005,
-      "conversionRate": 0.004056162065822738
-    },
-    "conversionChange": 0.3825003707230769,
-    "sessionChange": -0.12382735309412377
-  },
-  "mergedFrom": "2 days to yesterday"
+  "trend": null,
+  "mergedFrom": "90 days to yesterday"
 }
