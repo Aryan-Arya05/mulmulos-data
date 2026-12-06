@@ -2,8 +2,8 @@
   "source": "Shopify Admin API",
   "account": "shopmulmul.myshopify.com",
   "range": "2026-12-05 → 2026-12-06 IST",
-  "fetchedAt": "2026-12-05T22:05:22.101Z",
-  "rowCount": 94,
+  "fetchedAt": "2026-12-06T04:49:12.881Z",
+  "rowCount": 96,
   "currency": "INR",
   "truncated": false,
   "rebookWindowDays": 3,
@@ -17,75 +17,75 @@
     "note": "Retail proper is not in Shopify — it lives in eRetail. Re-books are labelled, never subtracted, so totals reconcile against Shopify's own reports."
   },
   "totals": {
-    "revenue": 2005209.1,
-    "orders": 87,
-    "digitalRevenue": 742640,
-    "digitalShare": 0.3703553908667181,
-    "newCustomers": 37,
-    "returningCustomers": 50,
-    "newCustomerShare": 0.42528735632183906,
+    "revenue": 2078059.1,
+    "orders": 89,
+    "digitalRevenue": 815490,
+    "digitalShare": 0.3924286850167062,
+    "newCustomers": 38,
+    "returningCustomers": 51,
+    "newCustomerShare": 0.42696629213483145,
     "rebookOrders": 12,
     "rebookValue": 301054.6,
-    "revenueExcludingRebooks": 1704154.5,
+    "revenueExcludingRebooks": 1777004.5,
     "giftGrossValue": 0,
     "giftCashReceived": 0,
     "giftValueWaived": 0
   },
   "buckets": [
     {
+      "bucket": "online",
+      "revenue": 655340,
+      "orders": 28,
+      "share": 0.315361579466147,
+      "aov": 23405
+    },
+    {
       "bucket": "stylist",
       "revenue": 597519.5,
       "orders": 23,
-      "share": 0.29798363671898354,
+      "share": 0.28753729862639615,
       "aov": 25979.108695652172
-    },
-    {
-      "bucket": "online",
-      "revenue": 582490,
-      "orders": 26,
-      "share": 0.29048840841586043,
-      "aov": 22403.46153846154
     },
     {
       "bucket": "retail_assist",
       "revenue": 329095,
       "orders": 17,
-      "share": 0.164120041146831,
+      "share": 0.15836652576435387,
       "aov": 19358.529411764706
     },
     {
       "bucket": "app",
       "revenue": 160150,
       "orders": 8,
-      "share": 0.07986698245085762,
+      "share": 0.07706710555055916,
       "aov": 20018.75
     },
     {
       "bucket": "online_to_draft",
       "revenue": 144000,
       "orders": 5,
-      "share": 0.07181295955618792,
+      "share": 0.06929543052938196,
       "aov": 28800
     },
     {
       "bucket": "other_to_draft",
       "revenue": 111100,
       "orders": 5,
-      "share": 0.055405693102031105,
+      "share": 0.05346334952648844,
       "aov": 22220
     },
     {
       "bucket": "app_to_draft",
       "revenue": 45954.6,
       "orders": 2,
-      "share": 0.02291760993903329,
+      "share": 0.022114192998649557,
       "aov": 22977.3
     },
     {
       "bucket": "draft_unclassified",
       "revenue": 34900,
       "orders": 1,
-      "share": 0.01740466867021499,
+      "share": 0.016794517538023822,
       "aov": 34900
     }
   ],
@@ -9332,20 +9332,20 @@
   ],
   "actualRevenue": {
     "online": {
-      "orders": 26,
-      "grossSales": 599340,
+      "orders": 28,
+      "grossSales": 672190,
       "discounts": 500,
-      "tax": 94626.58,
+      "tax": 105739.3,
       "shipping": 0,
-      "netTotal": 582490,
+      "netTotal": 655340,
       "reversals": 21490.68,
       "reversalCount": 1,
       "rebookedNotReversed": 18844.07,
       "rebookedCount": 1,
       "cancelledOtherDay": 0,
       "cancelledOtherDayCount": 0,
-      "grossPlusTax": 693966.58,
-      "actual": 672475.8999999999
+      "grossPlusTax": 777929.3,
+      "actual": 756438.62
     },
     "app": {
       "orders": 8,
@@ -16488,12 +16488,12 @@
     {
       "date": "2026-12-06",
       "bucket": "online",
-      "orders": 2,
-      "grossSales": 38800,
+      "orders": 4,
+      "grossSales": 111650,
       "discounts": 0,
-      "tax": 5918.65,
+      "tax": 17031.37,
       "shipping": 0,
-      "netTotal": 38800,
+      "netTotal": 111650,
       "reversals": 0,
       "reversalCount": 0,
       "rebookedNotReversed": 0,
@@ -110102,6 +110102,26 @@
       "total": 20900,
       "cancelledAt": null,
       "state": "counted"
+    },
+    {
+      "name": "#ML255900",
+      "date": "2026-12-06",
+      "bucket": "online",
+      "gross": 59950,
+      "tax": 9144.92,
+      "total": 59950,
+      "cancelledAt": null,
+      "state": "counted"
+    },
+    {
+      "name": "#ML255901",
+      "date": "2026-12-06",
+      "bucket": "online",
+      "gross": 12900,
+      "tax": 1967.8,
+      "total": 12900,
+      "cancelledAt": null,
+      "state": "counted"
     }
   ],
   "products": [
@@ -110131,6 +110151,17 @@
       "digitalShare": 0.5
     },
     {
+      "title": "Avel Wool Orange Kaftan Set",
+      "category": "Kurta Sets",
+      "units": 3,
+      "revenue": 81000,
+      "byBucket": {
+        "online": 3
+      },
+      "digitalUnits": 3,
+      "digitalShare": 1
+    },
+    {
       "title": "Gift box",
       "category": "Gift Box",
       "units": 2,
@@ -110146,17 +110177,6 @@
       "category": "Kurta Sets",
       "units": 2,
       "revenue": 47800,
-      "byBucket": {
-        "online": 2
-      },
-      "digitalUnits": 2,
-      "digitalShare": 1
-    },
-    {
-      "title": "Avel Wool Orange Kaftan Set",
-      "category": "Kurta Sets",
-      "units": 2,
-      "revenue": 54000,
       "byBucket": {
         "online": 2
       },
@@ -110182,6 +110202,18 @@
       "revenue": 33800,
       "byBucket": {
         "other_to_draft": 1,
+        "online": 1
+      },
+      "digitalUnits": 1,
+      "digitalShare": 0.5
+    },
+    {
+      "title": "Eloise Wool Navy Long Kurta Set with Yellow Shawl",
+      "category": "Kurta Sets",
+      "units": 2,
+      "revenue": 65900,
+      "byBucket": {
+        "online_to_draft": 1,
         "online": 1
       },
       "digitalUnits": 1,
@@ -110485,17 +110517,6 @@
       "revenue": 26900,
       "byBucket": {
         "stylist": 1
-      },
-      "digitalUnits": 0,
-      "digitalShare": 0
-    },
-    {
-      "title": "Eloise Wool Navy Long Kurta Set with Yellow Shawl",
-      "category": "Kurta Sets",
-      "units": 1,
-      "revenue": 32950,
-      "byBucket": {
-        "online_to_draft": 1
       },
       "digitalUnits": 0,
       "digitalShare": 0
@@ -111121,6 +111142,17 @@
       "category": "Kurta Sets",
       "units": 1,
       "revenue": 20900,
+      "byBucket": {
+        "online": 1
+      },
+      "digitalUnits": 1,
+      "digitalShare": 1
+    },
+    {
+      "title": "Mava Denim Kurta Set",
+      "category": "Kurta Sets",
+      "units": 1,
+      "revenue": 12900,
       "byBucket": {
         "online": 1
       },
@@ -337186,6 +337218,30 @@
       "bucket": "online",
       "units": 1,
       "revenue": 20900
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Eloise Wool Navy Long Kurta Set with Yellow Shawl",
+      "category": "Kurta Sets",
+      "bucket": "online",
+      "units": 1,
+      "revenue": 32950
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Avel Wool Orange Kaftan Set",
+      "category": "Kurta Sets",
+      "bucket": "online",
+      "units": 1,
+      "revenue": 27000
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Mava Denim Kurta Set",
+      "category": "Kurta Sets",
+      "bucket": "online",
+      "units": 1,
+      "revenue": 12900
     }
   ],
   "bucketDaily": [
@@ -351565,10 +351621,10 @@
     {
       "date": "2026-12-06",
       "bucket": "online",
-      "revenue": 38800,
-      "orders": 2,
-      "newCustomers": 0,
-      "returningCustomers": 2,
+      "revenue": 111650,
+      "orders": 4,
+      "newCustomers": 1,
+      "returningCustomers": 3,
       "waived": 0
     }
   ],
@@ -381036,5 +381092,5 @@
       "orders": 1
     }
   ],
-  "mergedFrom": "2026-12-04 → 2026-12-05 IST"
+  "mergedFrom": "2026-12-05 → 2026-12-06 IST"
 }
