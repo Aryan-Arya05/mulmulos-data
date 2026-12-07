@@ -2,8 +2,8 @@
   "source": "Shopify Admin API",
   "account": "shopmulmul.myshopify.com",
   "range": "2026-12-06 → 2026-12-07 IST",
-  "fetchedAt": "2026-12-06T21:59:35.656Z",
-  "rowCount": 64,
+  "fetchedAt": "2026-12-07T05:08:04.794Z",
+  "rowCount": 69,
   "currency": "INR",
   "truncated": false,
   "rebookWindowDays": 3,
@@ -17,16 +17,16 @@
     "note": "Retail proper is not in Shopify — it lives in eRetail. Re-books are labelled, never subtracted, so totals reconcile against Shopify's own reports."
   },
   "totals": {
-    "revenue": 1204090,
-    "orders": 57,
-    "digitalRevenue": 802350,
-    "digitalShare": 0.6663538439817621,
-    "newCustomers": 30,
-    "returningCustomers": 27,
-    "newCustomerShare": 0.5263157894736842,
+    "revenue": 1271740,
+    "orders": 62,
+    "digitalRevenue": 870000,
+    "digitalShare": 0.6841020963404469,
+    "newCustomers": 32,
+    "returningCustomers": 30,
+    "newCustomerShare": 0.5161290322580645,
     "rebookOrders": 0,
     "rebookValue": 0,
-    "revenueExcludingRebooks": 1204090,
+    "revenueExcludingRebooks": 1271740,
     "giftGrossValue": 0,
     "giftCashReceived": 0,
     "giftValueWaived": 0
@@ -34,37 +34,37 @@
   "buckets": [
     {
       "bucket": "online",
-      "revenue": 531700,
-      "orders": 20,
-      "share": 0.4415782873373253,
-      "aov": 26585
+      "revenue": 592800,
+      "orders": 24,
+      "share": 0.46613301460990453,
+      "aov": 24700
     },
     {
       "bucket": "retail_assist",
       "revenue": 320650,
       "orders": 16,
-      "share": 0.2663006918087518,
+      "share": 0.2521348703351314,
       "aov": 20040.625
     },
     {
       "bucket": "app",
-      "revenue": 270650,
-      "orders": 13,
-      "share": 0.22477555664443688,
-      "aov": 20819.23076923077
+      "revenue": 277200,
+      "orders": 14,
+      "share": 0.2179690817305424,
+      "aov": 19800
     },
     {
       "bucket": "stylist",
       "revenue": 68240,
       "orders": 6,
-      "share": 0.05667350447225706,
+      "share": 0.05365876672904839,
       "aov": 11373.333333333334
     },
     {
       "bucket": "draft_unclassified",
       "revenue": 12850,
       "orders": 2,
-      "share": 0.010671959737228945,
+      "share": 0.010104266595373269,
       "aov": 6425
     }
   ],
@@ -9283,36 +9283,36 @@
   ],
   "actualRevenue": {
     "online": {
-      "orders": 20,
-      "grossSales": 532200,
+      "orders": 24,
+      "grossSales": 593300,
       "discounts": 500,
-      "tax": 105985.29000000001,
+      "tax": 115305.63000000002,
       "shipping": 0,
-      "netTotal": 531700,
+      "netTotal": 592800,
       "reversals": 24636.69,
       "reversalCount": 7,
       "rebookedNotReversed": 0,
       "rebookedCount": 0,
       "cancelledOtherDay": 0,
       "cancelledOtherDayCount": 0,
-      "grossPlusTax": 638185.29,
-      "actual": 613548.6000000001
+      "grossPlusTax": 708605.63,
+      "actual": 683968.9400000001
     },
     "app": {
-      "orders": 13,
-      "grossSales": 271150,
+      "orders": 14,
+      "grossSales": 277700,
       "discounts": 500,
-      "tax": 41467.00000000001,
+      "tax": 42466.15000000001,
       "shipping": 0,
-      "netTotal": 270650,
+      "netTotal": 277200,
       "reversals": 0,
       "reversalCount": 0,
       "rebookedNotReversed": 0,
       "rebookedCount": 0,
       "cancelledOtherDay": 0,
       "cancelledOtherDayCount": 0,
-      "grossPlusTax": 312617,
-      "actual": 312617
+      "grossPlusTax": 320166.15,
+      "actual": 320166.15
     }
   },
   "revenueDaily": [
@@ -16455,12 +16455,12 @@
     {
       "date": "2026-12-07",
       "bucket": "app",
-      "orders": 2,
-      "grossSales": 26400,
+      "orders": 3,
+      "grossSales": 32950,
       "discounts": 0,
-      "tax": 4064.3799999999997,
+      "tax": 5063.53,
       "shipping": 0,
-      "netTotal": 26400,
+      "netTotal": 32950,
       "reversals": 0,
       "reversalCount": 0,
       "rebookedNotReversed": 0,
@@ -16471,12 +16471,12 @@
     {
       "date": "2026-12-07",
       "bucket": "online",
-      "orders": 2,
-      "grossSales": 71750,
+      "orders": 6,
+      "grossSales": 132850,
       "discounts": 0,
-      "tax": 11186.71,
+      "tax": 20507.05,
       "shipping": 0,
-      "netTotal": 71750,
+      "netTotal": 132850,
       "reversals": 0,
       "reversalCount": 0,
       "rebookedNotReversed": 0,
@@ -110455,6 +110455,56 @@
       "total": 6450,
       "cancelledAt": null,
       "state": "counted"
+    },
+    {
+      "name": "#ML255961",
+      "date": "2026-12-07",
+      "bucket": "online",
+      "gross": 22900,
+      "tax": 3493.22,
+      "total": 22900,
+      "cancelledAt": null,
+      "state": "counted"
+    },
+    {
+      "name": "#ML255962",
+      "date": "2026-12-07",
+      "bucket": "online",
+      "gross": 13400,
+      "tax": 2044.07,
+      "total": 13400,
+      "cancelledAt": null,
+      "state": "counted"
+    },
+    {
+      "name": "#ML255963",
+      "date": "2026-12-07",
+      "bucket": "online",
+      "gross": 9950,
+      "tax": 1517.8,
+      "total": 9950,
+      "cancelledAt": null,
+      "state": "counted"
+    },
+    {
+      "name": "#ML255964",
+      "date": "2026-12-07",
+      "bucket": "online",
+      "gross": 14850,
+      "tax": 2265.25,
+      "total": 14850,
+      "cancelledAt": null,
+      "state": "counted"
+    },
+    {
+      "name": "#ML255965",
+      "date": "2026-12-07",
+      "bucket": "app",
+      "gross": 6550,
+      "tax": 999.15,
+      "total": 6550,
+      "cancelledAt": null,
+      "state": "counted"
     }
   ],
   "products": [
@@ -111165,9 +111215,65 @@
       },
       "digitalUnits": 1,
       "digitalShare": 1
+    },
+    {
+      "title": "Ivana Organza Light Blue Anarkali Kurta Set",
+      "category": "Kurta Sets",
+      "units": 1,
+      "revenue": 22900,
+      "byBucket": {
+        "online": 1
+      },
+      "digitalUnits": 1,
+      "digitalShare": 1
+    },
+    {
+      "title": "Kangna Crepe Terracotta Kurta Set",
+      "category": "Kurta Sets",
+      "units": 1,
+      "revenue": 13400,
+      "byBucket": {
+        "online": 1
+      },
+      "digitalUnits": 1,
+      "digitalShare": 1
+    },
+    {
+      "title": "Saurmi Lawn White & Navy Co-ord Set",
+      "category": "Co-ord Sets",
+      "units": 1,
+      "revenue": 9950,
+      "byBucket": {
+        "online": 1
+      },
+      "digitalUnits": 1,
+      "digitalShare": 1
+    },
+    {
+      "title": "Kanji Supima Cotton Grey Kurta with Vera Grey Pant Set",
+      "category": "Kurta Sets",
+      "units": 1,
+      "revenue": 14850,
+      "byBucket": {
+        "online": 1
+      },
+      "digitalUnits": 1,
+      "digitalShare": 1
+    },
+    {
+      "title": "Mulmul Nora Gold Soft Pouch Bag",
+      "category": "Clutch Bag",
+      "units": 1,
+      "revenue": 6550,
+      "byBucket": {
+        "app": 1
+      },
+      "digitalUnits": 1,
+      "digitalShare": 1
     }
   ],
   "categories": [
+    "Clutch Bag",
     "Co-ord Sets",
     "Dupatta",
     "Flats",
@@ -337717,6 +337823,46 @@
       "bucket": "app",
       "units": 1,
       "revenue": 6450
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Ivana Organza Light Blue Anarkali Kurta Set",
+      "category": "Kurta Sets",
+      "bucket": "online",
+      "units": 1,
+      "revenue": 22900
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Kangna Crepe Terracotta Kurta Set",
+      "category": "Kurta Sets",
+      "bucket": "online",
+      "units": 1,
+      "revenue": 13400
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Saurmi Lawn White & Navy Co-ord Set",
+      "category": "Co-ord Sets",
+      "bucket": "online",
+      "units": 1,
+      "revenue": 9950
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Kanji Supima Cotton Grey Kurta with Vera Grey Pant Set",
+      "category": "Kurta Sets",
+      "bucket": "online",
+      "units": 1,
+      "revenue": 14850
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Mulmul Nora Gold Soft Pouch Bag",
+      "category": "Clutch Bag",
+      "bucket": "app",
+      "units": 1,
+      "revenue": 6550
     }
   ],
   "bucketDaily": [
@@ -352132,19 +352278,19 @@
     {
       "date": "2026-12-07",
       "bucket": "app",
-      "revenue": 26400,
-      "orders": 2,
+      "revenue": 32950,
+      "orders": 3,
       "newCustomers": 1,
-      "returningCustomers": 1,
+      "returningCustomers": 2,
       "waived": 0
     },
     {
       "date": "2026-12-07",
       "bucket": "online",
-      "revenue": 71750,
-      "orders": 2,
-      "newCustomers": 1,
-      "returningCustomers": 1,
+      "revenue": 132850,
+      "orders": 6,
+      "newCustomers": 3,
+      "returningCustomers": 3,
       "waived": 0
     }
   ],
@@ -381690,5 +381836,5 @@
       "orders": 1
     }
   ],
-  "mergedFrom": "2026-12-05 → 2026-12-06 IST"
+  "mergedFrom": "2026-12-06 → 2026-12-07 IST"
 }
