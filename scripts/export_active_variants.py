@@ -65,6 +65,25 @@ def run_bulk(path):
             for chunk in r.iter_content(1 << 20): f.write(chunk)
     return int(op["objectCount"])
 
+PAGE = """
+query($after:String){ productVariants(first:250, after:$after, sortKey:ID){
+  pageInfo{ hasNextPage endCursor }
+  nodes{ id sku inventoryItem{ id } product{ id status } } } }
+"""
+
+def run_paged(path):
+    """Fallback when the token cannot run bulk operations: page through every variant."""
+    after, n = None, 0
+    with open(path, "w", encoding="utf-8") as f:
+        while True:
+            d = gql(PAGE, {"after": after})["productVariants"]
+            for node in d["nodes"]:
+                f.write(json.dumps(node) + "\n"); n += 1
+            if n % 10000 < 250: print("  paged", n, flush=True)
+            if not d["pageInfo"]["hasNextPage"]: break
+            after = d["pageInfo"]["endCursor"]
+    return n
+
 num = lambda gid: gid.rsplit("/", 1)[-1]
 
 def load(path):
@@ -143,7 +162,7 @@ def build(path, label, store_line, run_ist, clean, dup, fix, system, source_rows
     line(["Blank SKU - System", len(system), "Products where NO variant has a SKU - configurator / made-to-measure / app-generated. Expected, not an error. Exclude from SKU-keyed joins."])
     line(["TOTAL", "=SUM(B5:B8)", "Must equal the source row count below."], bold=True)
     line([None])
-    line(["Source row count", source_rows, f"Variants on ACTIVE products in the Shopify bulk export. The export held {all_rows:,} variants across all product statuses; draft and archived products are left out. If TOTAL above does not match this, a row was lost."])
+    line(["Source row count", source_rows, f"Variants on ACTIVE products in the Shopify export. The export held {all_rows:,} variants across all product statuses; draft and archived products are left out. If TOTAL above does not match this, a row was lost."])
     line([None])
     line(["duplicate_scope values"], bold=True)
     line(["SAME PRODUCT - true error", None, "One SKU on several variants of the SAME product (e.g. one SKU across 5 sizes). Always wrong - each size needs its own SKU."])
@@ -171,8 +190,13 @@ def main():
     if not jsonl:
         if not TOKEN: sys.exit("SHOPIFY_ACCESS_TOKEN missing")
         jsonl = os.path.join(os.path.dirname(a.out) or ".", "variants_bulk.jsonl")
-        objects = run_bulk(jsonl)
-        print("bulk objectCount", objects)
+        try:
+            objects = run_bulk(jsonl)
+            print("bulk objectCount", objects)
+        except RuntimeError as e:
+            if "ACCESS_DENIED" not in str(e): raise
+            print("bulk operations not allowed for this token; paging instead", flush=True)
+            print("paged variants", run_paged(jsonl))
     rows, statuses = load(jsonl)
     all_rows = sum(statuses.values())
     clean, dup, fix, system = split(rows)
