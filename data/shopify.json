@@ -2,8 +2,8 @@
   "source": "Shopify Admin API",
   "account": "shopmulmul.myshopify.com",
   "range": "2026-12-17 → 2026-12-18 IST",
-  "fetchedAt": "2026-12-17T20:58:59.821Z",
-  "rowCount": 66,
+  "fetchedAt": "2026-12-18T03:09:23.488Z",
+  "rowCount": 67,
   "currency": "INR",
   "truncated": false,
   "rebookWindowDays": 3,
@@ -17,16 +17,16 @@
     "note": "Retail proper is not in Shopify — it lives in eRetail. Re-books are labelled, never subtracted, so totals reconcile against Shopify's own reports."
   },
   "totals": {
-    "revenue": 1441879.5,
-    "orders": 62,
-    "digitalRevenue": 601500,
-    "digitalShare": 0.4171638476030764,
-    "newCustomers": 25,
+    "revenue": 1466729.5,
+    "orders": 63,
+    "digitalRevenue": 626350,
+    "digitalShare": 0.42703852346325616,
+    "newCustomers": 26,
     "returningCustomers": 37,
-    "newCustomerShare": 0.4032258064516129,
+    "newCustomerShare": 0.4126984126984127,
     "rebookOrders": 3,
     "rebookValue": 49139,
-    "revenueExcludingRebooks": 1392740.5,
+    "revenueExcludingRebooks": 1417590.5,
     "giftGrossValue": 0,
     "giftCashReceived": 0,
     "giftValueWaived": 0
@@ -36,49 +36,49 @@
       "bucket": "stylist",
       "revenue": 390695.5,
       "orders": 19,
-      "share": 0.2709626567268624,
+      "share": 0.26637188384088545,
       "aov": 20562.92105263158
     },
     {
       "bucket": "online",
-      "revenue": 317000,
-      "orders": 13,
-      "share": 0.21985193630951824,
-      "aov": 24384.615384615383
+      "revenue": 341850,
+      "orders": 14,
+      "share": 0.23306956054269037,
+      "aov": 24417.85714285714
     },
     {
       "bucket": "retail_assist",
       "revenue": 306600,
       "orders": 12,
-      "share": 0.212639128304411,
+      "share": 0.20903649923179426,
       "aov": 25550
     },
     {
       "bucket": "app",
       "revenue": 284500,
       "orders": 12,
-      "share": 0.19731191129355816,
+      "share": 0.19396896292056579,
       "aov": 23708.333333333332
     },
     {
       "bucket": "draft_unclassified",
       "revenue": 93945,
       "orders": 3,
-      "share": 0.06515454308074982,
+      "share": 0.06405066510218824,
       "aov": 31315
     },
     {
       "bucket": "other_to_draft",
       "revenue": 37189,
       "orders": 2,
-      "share": 0.025792030471339666,
+      "share": 0.025355050130238737,
       "aov": 18594.5
     },
     {
       "bucket": "online_to_draft",
       "revenue": 11950,
       "orders": 1,
-      "share": 0.008287793813560703,
+      "share": 0.008147378231637121,
       "aov": 11950
     }
   ],
@@ -9679,20 +9679,20 @@
   ],
   "actualRevenue": {
     "online": {
-      "orders": 13,
-      "grossSales": 317000,
+      "orders": 14,
+      "grossSales": 341850,
       "discounts": 0,
-      "tax": 50660.68,
+      "tax": 54451.36,
       "shipping": 0,
-      "netTotal": 317000,
+      "netTotal": 341850,
       "reversals": 2051.69,
       "reversalCount": 1,
       "rebookedNotReversed": 0,
       "rebookedCount": 0,
       "cancelledOtherDay": 0,
       "cancelledOtherDayCount": 0,
-      "grossPlusTax": 367660.68,
-      "actual": 365608.99
+      "grossPlusTax": 396301.36,
+      "actual": 394249.67
     },
     "app": {
       "orders": 12,
@@ -17209,6 +17209,22 @@
       "tax": 2730.51,
       "shipping": 0,
       "netTotal": 17900,
+      "reversals": 0,
+      "reversalCount": 0,
+      "rebookedNotReversed": 0,
+      "rebookedCount": 0,
+      "cancelledOtherDay": 0,
+      "cancelledOtherDayCount": 0
+    },
+    {
+      "date": "2026-12-18",
+      "bucket": "online",
+      "orders": 1,
+      "grossSales": 24850,
+      "discounts": 0,
+      "tax": 3790.68,
+      "shipping": 0,
+      "netTotal": 24850,
       "reversals": 0,
       "reversalCount": 0,
       "rebookedNotReversed": 0,
@@ -114277,6 +114293,16 @@
       "total": 17900,
       "cancelledAt": null,
       "state": "counted"
+    },
+    {
+      "name": "#ML256879",
+      "date": "2026-12-18",
+      "bucket": "online",
+      "gross": 24850,
+      "tax": 3790.68,
+      "total": 24850,
+      "cancelledAt": null,
+      "state": "counted"
     }
   ],
   "products": [
@@ -115110,6 +115136,17 @@
       "revenue": 32950,
       "byBucket": {
         "app": 1
+      },
+      "digitalUnits": 1,
+      "digitalShare": 1
+    },
+    {
+      "title": "Dariya Bemberg Giraffe Lime Kurta Set",
+      "category": "Kurta Sets",
+      "units": 1,
+      "revenue": 24850,
+      "byBucket": {
+        "online": 1
       },
       "digitalUnits": 1,
       "digitalShare": 1
@@ -349835,6 +349872,14 @@
       "bucket": "app",
       "units": 1,
       "revenue": 17900
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Dariya Bemberg Giraffe Lime Kurta Set",
+      "category": "Kurta Sets",
+      "bucket": "online",
+      "units": 1,
+      "revenue": 24850
     }
   ],
   "bucketDaily": [
@@ -364992,6 +365037,15 @@
       "orders": 1,
       "newCustomers": 0,
       "returningCustomers": 1,
+      "waived": 0
+    },
+    {
+      "date": "2026-12-18",
+      "bucket": "online",
+      "revenue": 24850,
+      "orders": 1,
+      "newCustomers": 1,
+      "returningCustomers": 0,
       "waived": 0
     }
   ],
@@ -396025,5 +396079,5 @@
       "orders": 1
     }
   ],
-  "mergedFrom": "2026-12-16 → 2026-12-17 IST"
+  "mergedFrom": "2026-12-17 → 2026-12-18 IST"
 }
