@@ -2,8 +2,8 @@
   "source": "Shopify Admin API",
   "account": "shopmulmul.myshopify.com",
   "range": "2026-12-18 → 2026-12-19 IST",
-  "fetchedAt": "2026-12-18T20:20:47.927Z",
-  "rowCount": 84,
+  "fetchedAt": "2026-12-19T03:02:59.424Z",
+  "rowCount": 86,
   "currency": "INR",
   "truncated": false,
   "rebookWindowDays": 3,
@@ -17,16 +17,16 @@
     "note": "Retail proper is not in Shopify — it lives in eRetail. Re-books are labelled, never subtracted, so totals reconcile against Shopify's own reports."
   },
   "totals": {
-    "revenue": 1839843.7,
-    "orders": 82,
-    "digitalRevenue": 543907.2,
-    "digitalShare": 0.2956268513461225,
+    "revenue": 1877453.7,
+    "orders": 84,
+    "digitalRevenue": 581517.2,
+    "digitalShare": 0.309737172213621,
     "newCustomers": 49,
-    "returningCustomers": 33,
-    "newCustomerShare": 0.5975609756097561,
+    "returningCustomers": 35,
+    "newCustomerShare": 0.5833333333333334,
     "rebookOrders": 2,
     "rebookValue": 44252,
-    "revenueExcludingRebooks": 1795591.7,
+    "revenueExcludingRebooks": 1833201.7,
     "giftGrossValue": 0,
     "giftCashReceived": 0,
     "giftValueWaived": 0
@@ -36,49 +36,49 @@
       "bucket": "retail_assist",
       "revenue": 670250,
       "orders": 28,
-      "share": 0.3642972498152968,
+      "share": 0.3569994828634123,
       "aov": 23937.5
     },
     {
       "bucket": "stylist",
       "revenue": 555534.5,
       "orders": 25,
-      "share": 0.3019465729616054,
+      "share": 0.29589784291351634,
       "aov": 22221.38
     },
     {
       "bucket": "online",
-      "revenue": 412145,
-      "orders": 19,
-      "share": 0.22401087657609176,
-      "aov": 21691.842105263157
+      "revenue": 449755,
+      "orders": 21,
+      "share": 0.2395558409775964,
+      "aov": 21416.904761904763
     },
     {
       "bucket": "app",
       "revenue": 131762.2,
       "orders": 7,
-      "share": 0.07161597477003075,
+      "share": 0.07018133123602463,
       "aov": 18823.17142857143
     },
     {
       "bucket": "app_to_draft",
       "revenue": 39290,
       "orders": 1,
-      "share": 0.021355074890329,
+      "share": 0.0209272803904565,
       "aov": 39290
     },
     {
       "bucket": "draft_unclassified",
       "revenue": 25900,
       "orders": 1,
-      "share": 0.014077282760486665,
+      "share": 0.013795280277750658,
       "aov": 25900
     },
     {
       "bucket": "other_to_draft",
       "revenue": 4962,
       "orders": 1,
-      "share": 0.0026969682261596462,
+      "share": 0.0026429413412431954,
       "aov": 4962
     }
   ],
@@ -9709,20 +9709,20 @@
   ],
   "actualRevenue": {
     "online": {
-      "orders": 19,
-      "grossSales": 412145,
-      "discounts": 0,
-      "tax": 62869.579999999994,
+      "orders": 21,
+      "grossSales": 451945,
+      "discounts": 2190,
+      "tax": 68606.69999999998,
       "shipping": 0,
-      "netTotal": 412145,
+      "netTotal": 449755,
       "reversals": 0,
       "reversalCount": 0,
       "rebookedNotReversed": 0,
       "rebookedCount": 0,
       "cancelledOtherDay": 0,
       "cancelledOtherDayCount": 0,
-      "grossPlusTax": 475014.58,
-      "actual": 475014.58
+      "grossPlusTax": 520551.69999999995,
+      "actual": 520551.69999999995
     },
     "app": {
       "orders": 7,
@@ -17265,12 +17265,12 @@
     {
       "date": "2026-12-19",
       "bucket": "online",
-      "orders": 3,
-      "grossSales": 54300,
-      "discounts": 0,
-      "tax": 8283.050000000001,
+      "orders": 5,
+      "grossSales": 94100,
+      "discounts": 2190,
+      "tax": 14020.170000000002,
       "shipping": 0,
-      "netTotal": 54300,
+      "netTotal": 91910,
       "reversals": 0,
       "reversalCount": 0,
       "rebookedNotReversed": 0,
@@ -114599,6 +114599,26 @@
       "total": 15450,
       "cancelledAt": null,
       "state": "counted"
+    },
+    {
+      "name": "#ML256962",
+      "date": "2026-12-19",
+      "bucket": "online",
+      "gross": 21900,
+      "tax": 3006.61,
+      "total": 19710,
+      "cancelledAt": null,
+      "state": "counted"
+    },
+    {
+      "name": "#ML256963",
+      "date": "2026-12-19",
+      "bucket": "online",
+      "gross": 17900,
+      "tax": 2730.51,
+      "total": 17900,
+      "cancelledAt": null,
+      "state": "counted"
     }
   ],
   "products": [
@@ -115576,6 +115596,28 @@
       "category": "Kurta Sets",
       "units": 1,
       "revenue": 15450,
+      "byBucket": {
+        "online": 1
+      },
+      "digitalUnits": 1,
+      "digitalShare": 1
+    },
+    {
+      "title": "Reja Organza Electric Blue Co-ord Set",
+      "category": "Co-ord Sets",
+      "units": 1,
+      "revenue": 21900,
+      "byBucket": {
+        "online": 1
+      },
+      "digitalUnits": 1,
+      "digitalShare": 1
+    },
+    {
+      "title": "Maru Denim Co-ord Set",
+      "category": "Co-ord Sets",
+      "units": 1,
+      "revenue": 17900,
       "byBucket": {
         "online": 1
       },
@@ -351082,6 +351124,22 @@
       "bucket": "online",
       "units": 1,
       "revenue": 15450
+    },
+    {
+      "date": "2026-12-19",
+      "title": "Reja Organza Electric Blue Co-ord Set",
+      "category": "Co-ord Sets",
+      "bucket": "online",
+      "units": 1,
+      "revenue": 21900
+    },
+    {
+      "date": "2026-12-19",
+      "title": "Maru Denim Co-ord Set",
+      "category": "Co-ord Sets",
+      "bucket": "online",
+      "units": 1,
+      "revenue": 17900
     }
   ],
   "bucketDaily": [
@@ -366298,10 +366356,10 @@
     {
       "date": "2026-12-19",
       "bucket": "online",
-      "revenue": 54300,
-      "orders": 3,
+      "revenue": 91910,
+      "orders": 5,
       "newCustomers": 2,
-      "returningCustomers": 1,
+      "returningCustomers": 3,
       "waived": 0
     }
   ],
@@ -397485,5 +397543,5 @@
       "orders": 1
     }
   ],
-  "mergedFrom": "2026-12-17 → 2026-12-18 IST"
+  "mergedFrom": "2026-12-18 → 2026-12-19 IST"
 }
