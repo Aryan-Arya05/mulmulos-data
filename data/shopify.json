@@ -2,8 +2,8 @@
   "source": "Shopify Admin API",
   "account": "shopmulmul.myshopify.com",
   "range": "2026-12-20 → 2026-12-21 IST",
-  "fetchedAt": "2026-12-20T19:00:00.043Z",
-  "rowCount": 43,
+  "fetchedAt": "2026-12-21T03:03:43.679Z",
+  "rowCount": 45,
   "currency": "INR",
   "truncated": false,
   "rebookWindowDays": 3,
@@ -17,16 +17,16 @@
     "note": "Retail proper is not in Shopify — it lives in eRetail. Re-books are labelled, never subtracted, so totals reconcile against Shopify's own reports."
   },
   "totals": {
-    "revenue": 914563,
-    "orders": 43,
-    "digitalRevenue": 554100,
-    "digitalShare": 0.6058631280731891,
-    "newCustomers": 15,
-    "returningCustomers": 28,
-    "newCustomerShare": 0.3488372093023256,
+    "revenue": 997163,
+    "orders": 45,
+    "digitalRevenue": 636700,
+    "digitalShare": 0.638511457003519,
+    "newCustomers": 16,
+    "returningCustomers": 29,
+    "newCustomerShare": 0.35555555555555557,
     "rebookOrders": 1,
     "rebookValue": 22900,
-    "revenueExcludingRebooks": 891663,
+    "revenueExcludingRebooks": 974263,
     "giftGrossValue": 0,
     "giftCashReceived": 0,
     "giftValueWaived": 0
@@ -34,44 +34,44 @@
   "buckets": [
     {
       "bucket": "online",
-      "revenue": 428100,
-      "orders": 20,
-      "share": 0.46809241134837076,
-      "aov": 21405
+      "revenue": 483300,
+      "orders": 21,
+      "share": 0.4846750230403655,
+      "aov": 23014.285714285714
     },
     {
       "bucket": "stylist",
       "revenue": 258913,
       "orders": 12,
-      "share": 0.28310023475692764,
+      "share": 0.2596496259889306,
       "aov": 21576.083333333332
     },
     {
       "bucket": "app",
-      "revenue": 126000,
-      "orders": 6,
-      "share": 0.1377707167248183,
-      "aov": 21000
+      "revenue": 153400,
+      "orders": 7,
+      "share": 0.15383643396315347,
+      "aov": 21914.285714285714
     },
     {
       "bucket": "retail_assist",
       "revenue": 52750,
       "orders": 3,
-      "share": 0.057677819898683855,
+      "share": 0.052900077519924024,
       "aov": 17583.333333333332
     },
     {
       "bucket": "draft_unclassified",
       "revenue": 25900,
       "orders": 1,
-      "share": 0.028319536215657096,
+      "share": 0.02597368735101483,
       "aov": 25900
     },
     {
       "bucket": "online_to_draft",
       "revenue": 22900,
       "orders": 1,
-      "share": 0.025039281055542373,
+      "share": 0.02296515213661157,
       "aov": 22900
     }
   ],
@@ -9582,36 +9582,36 @@
   ],
   "actualRevenue": {
     "online": {
-      "orders": 20,
-      "grossSales": 428100,
+      "orders": 21,
+      "grossSales": 483300,
       "discounts": 0,
-      "tax": 65631.27000000002,
+      "tax": 74051.61000000002,
       "shipping": 0,
-      "netTotal": 428100,
+      "netTotal": 483300,
       "reversals": 0,
       "reversalCount": 0,
       "rebookedNotReversed": 0,
       "rebookedCount": 0,
       "cancelledOtherDay": 0,
       "cancelledOtherDayCount": 0,
-      "grossPlusTax": 493731.27,
-      "actual": 493731.27
+      "grossPlusTax": 557351.61,
+      "actual": 557351.61
     },
     "app": {
-      "orders": 6,
-      "grossSales": 126000,
-      "discounts": 0,
-      "tax": 19390.480000000003,
+      "orders": 7,
+      "grossSales": 153900,
+      "discounts": 500,
+      "tax": 23570.140000000003,
       "shipping": 0,
-      "netTotal": 126000,
+      "netTotal": 153400,
       "reversals": 0,
       "reversalCount": 0,
       "rebookedNotReversed": 0,
       "rebookedCount": 0,
       "cancelledOtherDay": 0,
       "cancelledOtherDayCount": 0,
-      "grossPlusTax": 145390.48,
-      "actual": 145390.48
+      "grossPlusTax": 177470.14,
+      "actual": 177470.14
     }
   },
   "revenueDaily": [
@@ -17202,12 +17202,12 @@
     {
       "date": "2026-12-21",
       "bucket": "online",
-      "orders": 1,
-      "grossSales": 10900,
+      "orders": 2,
+      "grossSales": 66100,
       "discounts": 0,
-      "tax": 1662.71,
+      "tax": 10083.05,
       "shipping": 0,
-      "netTotal": 10900,
+      "netTotal": 66100,
       "reversals": 0,
       "reversalCount": 0,
       "rebookedNotReversed": 0,
@@ -17218,12 +17218,12 @@
     {
       "date": "2026-12-21",
       "bucket": "app",
-      "orders": 1,
-      "grossSales": 15900,
-      "discounts": 0,
-      "tax": 2425.42,
+      "orders": 2,
+      "grossSales": 43800,
+      "discounts": 500,
+      "tax": 6605.08,
       "shipping": 0,
-      "netTotal": 15900,
+      "netTotal": 43300,
       "reversals": 0,
       "reversalCount": 0,
       "rebookedNotReversed": 0,
@@ -115072,6 +115072,26 @@
       "total": 15900,
       "cancelledAt": null,
       "state": "counted"
+    },
+    {
+      "name": "#ML257074",
+      "date": "2026-12-21",
+      "bucket": "online",
+      "gross": 55200,
+      "tax": 8420.34,
+      "total": 55200,
+      "cancelledAt": null,
+      "state": "counted"
+    },
+    {
+      "name": "#ML257075",
+      "date": "2026-12-21",
+      "bucket": "app",
+      "gross": 27900,
+      "tax": 4179.66,
+      "total": 27400,
+      "cancelledAt": null,
+      "state": "counted"
     }
   ],
   "products": [
@@ -115110,6 +115130,18 @@
       },
       "digitalUnits": 2,
       "digitalShare": 0.6666666666666666
+    },
+    {
+      "title": "Runa Cupro Satin Blue Kurta Set",
+      "category": "Kurta Sets",
+      "units": 2,
+      "revenue": 55800,
+      "byBucket": {
+        "online": 1,
+        "app": 1
+      },
+      "digitalUnits": 2,
+      "digitalShare": 1
     },
     {
       "title": "Yaira Cupro Satin Fuchsia Kurta Set",
@@ -115200,17 +115232,6 @@
       },
       "digitalUnits": 0,
       "digitalShare": 0
-    },
-    {
-      "title": "Runa Cupro Satin Blue Kurta Set",
-      "category": "Kurta Sets",
-      "units": 1,
-      "revenue": 27900,
-      "byBucket": {
-        "online": 1
-      },
-      "digitalUnits": 1,
-      "digitalShare": 1
     },
     {
       "title": "Mulmul Organza Agira Anarkali Off White Kurta",
@@ -115549,6 +115570,39 @@
       "revenue": 15900,
       "byBucket": {
         "app": 1
+      },
+      "digitalUnits": 1,
+      "digitalShare": 1
+    },
+    {
+      "title": "Yaira Cupro Satin Matcha Green Kurta Set",
+      "category": "Kurta Sets",
+      "units": 1,
+      "revenue": 23900,
+      "byBucket": {
+        "online": 1
+      },
+      "digitalUnits": 1,
+      "digitalShare": 1
+    },
+    {
+      "title": "Ceya Lawn Printed Off White Kurta Set",
+      "category": "Kurta Sets",
+      "units": 1,
+      "revenue": 17400,
+      "byBucket": {
+        "online": 1
+      },
+      "digitalUnits": 1,
+      "digitalShare": 1
+    },
+    {
+      "title": "Kalani Supima Cotton Pink Co-ord Set",
+      "category": "Co-ord Sets",
+      "units": 1,
+      "revenue": 13900,
+      "byBucket": {
+        "online": 1
       },
       "digitalUnits": 1,
       "digitalShare": 1
@@ -352119,6 +352173,38 @@
       "bucket": "app",
       "units": 1,
       "revenue": 15900
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Yaira Cupro Satin Matcha Green Kurta Set",
+      "category": "Kurta Sets",
+      "bucket": "online",
+      "units": 1,
+      "revenue": 23900
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Ceya Lawn Printed Off White Kurta Set",
+      "category": "Kurta Sets",
+      "bucket": "online",
+      "units": 1,
+      "revenue": 17400
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Kalani Supima Cotton Pink Co-ord Set",
+      "category": "Co-ord Sets",
+      "bucket": "online",
+      "units": 1,
+      "revenue": 13900
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Runa Cupro Satin Blue Kurta Set",
+      "category": "Kurta Sets",
+      "bucket": "app",
+      "units": 1,
+      "revenue": 27900
     }
   ],
   "bucketDaily": [
@@ -367443,18 +367529,18 @@
     {
       "date": "2026-12-21",
       "bucket": "online",
-      "revenue": 10900,
-      "orders": 1,
+      "revenue": 66100,
+      "orders": 2,
       "newCustomers": 0,
-      "returningCustomers": 1,
+      "returningCustomers": 2,
       "waived": 0
     },
     {
       "date": "2026-12-21",
       "bucket": "app",
-      "revenue": 15900,
-      "orders": 1,
-      "newCustomers": 0,
+      "revenue": 43300,
+      "orders": 2,
+      "newCustomers": 1,
       "returningCustomers": 1,
       "waived": 0
     }
@@ -398807,5 +398893,5 @@
       "orders": 1
     }
   ],
-  "mergedFrom": "2026-12-19 → 2026-12-20 IST"
+  "mergedFrom": "2026-12-20 → 2026-12-21 IST"
 }
