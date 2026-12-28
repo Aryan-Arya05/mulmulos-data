@@ -2,8 +2,8 @@
   "source": "Shopify Admin API",
   "account": "shopmulmul.myshopify.com",
   "range": "2026-12-27 → 2026-12-28 IST",
-  "fetchedAt": "2026-12-27T21:30:11.167Z",
-  "rowCount": 38,
+  "fetchedAt": "2026-12-28T03:52:04.326Z",
+  "rowCount": 41,
   "currency": "INR",
   "truncated": false,
   "rebookWindowDays": 3,
@@ -17,16 +17,16 @@
     "note": "Retail proper is not in Shopify — it lives in eRetail. Re-books are labelled, never subtracted, so totals reconcile against Shopify's own reports."
   },
   "totals": {
-    "revenue": 764929.4,
-    "orders": 37,
-    "digitalRevenue": 531229.4,
-    "digitalShare": 0.6944816083680403,
-    "newCustomers": 12,
-    "returningCustomers": 25,
-    "newCustomerShare": 0.32432432432432434,
+    "revenue": 793829.4,
+    "orders": 38,
+    "digitalRevenue": 533229.4,
+    "digitalShare": 0.671717877921881,
+    "newCustomers": 14,
+    "returningCustomers": 24,
+    "newCustomerShare": 0.3684210526315789,
     "rebookOrders": 3,
     "rebookValue": 72800,
-    "revenueExcludingRebooks": 692129.4,
+    "revenueExcludingRebooks": 721029.4,
     "giftGrossValue": 0,
     "giftCashReceived": 0,
     "giftValueWaived": 0
@@ -34,52 +34,52 @@
   "buckets": [
     {
       "bucket": "online",
-      "revenue": 359289.3,
-      "orders": 20,
-      "share": 0.46970256339996863,
-      "aov": 17964.465
+      "revenue": 336339.3,
+      "orders": 19,
+      "share": 0.4236921686196051,
+      "aov": 17702.06842105263
     },
     {
       "bucket": "app",
-      "revenue": 171940.1,
-      "orders": 6,
-      "share": 0.22477904496807155,
-      "aov": 28656.683333333334
+      "revenue": 196890.1,
+      "orders": 7,
+      "share": 0.24802570930227577,
+      "aov": 28127.157142857144
     },
     {
       "bucket": "stylist",
-      "revenue": 100150,
-      "orders": 5,
-      "share": 0.1309271156266186,
-      "aov": 20030
+      "revenue": 127050,
+      "orders": 6,
+      "share": 0.16004698238689571,
+      "aov": 21175
     },
     {
       "bucket": "retail_assist",
       "revenue": 60750,
       "orders": 3,
-      "share": 0.07941909410201778,
+      "share": 0.07652777788275415,
       "aov": 20250
     },
     {
       "bucket": "online_to_draft",
       "revenue": 54850,
       "orders": 2,
-      "share": 0.07170596397523746,
+      "share": 0.0690954504834414,
       "aov": 27425
     },
     {
       "bucket": "other_to_draft",
       "revenue": 17950,
       "orders": 1,
-      "share": 0.02346621792808591,
+      "share": 0.02261191132502777,
       "aov": 17950
     }
   ],
   "stylists": [
     {
       "stylist": "Anjali",
-      "revenue": 40400,
-      "orders": 2
+      "revenue": 67300,
+      "orders": 3
     },
     {
       "stylist": "Sherryl",
@@ -9565,36 +9565,36 @@
   ],
   "actualRevenue": {
     "online": {
-      "orders": 20,
-      "grossSales": 370500,
+      "orders": 19,
+      "grossSales": 347550,
       "discounts": 11360.7,
-      "tax": 55159.91999999999,
+      "tax": 58203.13999999999,
       "shipping": 150,
-      "netTotal": 359289.3,
-      "reversals": 0,
-      "reversalCount": 0,
+      "netTotal": 336339.3,
+      "reversals": 6544.07,
+      "reversalCount": 2,
       "rebookedNotReversed": 0,
       "rebookedCount": 0,
       "cancelledOtherDay": 0,
       "cancelledOtherDayCount": 0,
-      "grossPlusTax": 425659.92,
-      "actual": 425659.92
+      "grossPlusTax": 405753.14,
+      "actual": 399209.07
     },
     "app": {
-      "orders": 6,
-      "grossSales": 173250,
+      "orders": 7,
+      "grossSales": 198200,
       "discounts": 1309.9,
-      "tax": 26228.15,
+      "tax": 30034.08,
       "shipping": 0,
-      "netTotal": 171940.1,
+      "netTotal": 196890.1,
       "reversals": 0,
       "reversalCount": 0,
       "rebookedNotReversed": 0,
       "rebookedCount": 0,
       "cancelledOtherDay": 0,
       "cancelledOtherDayCount": 0,
-      "grossPlusTax": 199478.15,
-      "actual": 199478.15
+      "grossPlusTax": 228234.08000000002,
+      "actual": 228234.08000000002
     }
   },
   "revenueDaily": [
@@ -17409,12 +17409,28 @@
     {
       "date": "2026-12-28",
       "bucket": "online",
-      "orders": 4,
-      "grossSales": 83750,
+      "orders": 3,
+      "grossSales": 60800,
       "discounts": 500,
-      "tax": 12699.15,
+      "tax": 15742.369999999999,
       "shipping": 0,
-      "netTotal": 83250,
+      "netTotal": 60300,
+      "reversals": 6544.07,
+      "reversalCount": 2,
+      "rebookedNotReversed": 0,
+      "rebookedCount": 0,
+      "cancelledOtherDay": 0,
+      "cancelledOtherDayCount": 0
+    },
+    {
+      "date": "2026-12-28",
+      "bucket": "app",
+      "orders": 1,
+      "grossSales": 24950,
+      "discounts": 0,
+      "tax": 3805.93,
+      "shipping": 0,
+      "netTotal": 24950,
       "reversals": 0,
       "reversalCount": 0,
       "rebookedNotReversed": 0,
@@ -116768,11 +116784,11 @@
       "name": "#ML257587",
       "date": "2026-12-28",
       "bucket": "online",
-      "gross": 23950,
+      "gross": 0,
       "tax": 3653.39,
-      "total": 23950,
-      "cancelledAt": null,
-      "state": "counted"
+      "total": 0,
+      "cancelledAt": "2026-12-28",
+      "state": "reversed"
     },
     {
       "name": "#ML257588",
@@ -116788,9 +116804,29 @@
       "name": "#ML257589",
       "date": "2026-12-28",
       "bucket": "online",
-      "gross": 18950,
+      "gross": 0,
       "tax": 2890.68,
-      "total": 18950,
+      "total": 0,
+      "cancelledAt": "2026-12-28",
+      "state": "reversed"
+    },
+    {
+      "name": "#ML257590",
+      "date": "2026-12-28",
+      "bucket": "app",
+      "gross": 24950,
+      "tax": 3805.93,
+      "total": 24950,
+      "cancelledAt": null,
+      "state": "counted"
+    },
+    {
+      "name": "#ML257591",
+      "date": "2026-12-28",
+      "bucket": "online",
+      "gross": 19950,
+      "tax": 3043.22,
+      "total": 19950,
       "cancelledAt": null,
       "state": "counted"
     }
@@ -116806,6 +116842,18 @@
         "app": 1
       },
       "digitalUnits": 5,
+      "digitalShare": 1
+    },
+    {
+      "title": "Koyal Cupro Satin Matcha Green Kaftan Set",
+      "category": "Co-ord Sets",
+      "units": 2,
+      "revenue": 49900,
+      "byBucket": {
+        "online": 1,
+        "app": 1
+      },
+      "digitalUnits": 2,
       "digitalShare": 1
     },
     {
@@ -116916,17 +116964,6 @@
       "revenue": 19900,
       "byBucket": {
         "app": 1
-      },
-      "digitalUnits": 1,
-      "digitalShare": 1
-    },
-    {
-      "title": "Koyal Cupro Satin Matcha Green Kaftan Set",
-      "category": "Co-ord Sets",
-      "units": 1,
-      "revenue": 24950,
-      "byBucket": {
-        "online": 1
       },
       "digitalUnits": 1,
       "digitalShare": 1
@@ -117174,17 +117211,6 @@
       "digitalShare": 1
     },
     {
-      "title": "Mori Velvet Navy Kurta with Banarasi Farshi Salwar",
-      "category": "Kurta Sets",
-      "units": 1,
-      "revenue": 23950,
-      "byBucket": {
-        "online": 1
-      },
-      "digitalUnits": 1,
-      "digitalShare": 1
-    },
-    {
       "title": "Sanjali Banarasi Fuchsia Saree with Raw Silk Blouse",
       "category": "Saree",
       "units": 1,
@@ -117196,15 +117222,26 @@
       "digitalShare": 1
     },
     {
-      "title": "Yaira Cupro Satin Fuchsia Kurta Set",
-      "category": "Kurta Sets",
+      "title": "Anji Lurex Organza Yellow Saree",
+      "category": "Saree",
       "units": 1,
-      "revenue": 18950,
+      "revenue": 19950,
       "byBucket": {
         "online": 1
       },
       "digitalUnits": 1,
       "digitalShare": 1
+    },
+    {
+      "title": "Maeri Cupro Satin Mustard Kurta Set",
+      "category": "Kurta Sets",
+      "units": 1,
+      "revenue": 26900,
+      "byBucket": {
+        "stylist": 1
+      },
+      "digitalUnits": 0,
+      "digitalShare": 0
     }
   ],
   "categories": [
@@ -358550,14 +358587,6 @@
     },
     {
       "date": "2026-12-28",
-      "title": "Mori Velvet Navy Kurta with Banarasi Farshi Salwar",
-      "category": "Kurta Sets",
-      "bucket": "online",
-      "units": 1,
-      "revenue": 23950
-    },
-    {
-      "date": "2026-12-28",
       "title": "Sanjali Banarasi Fuchsia Saree with Raw Silk Blouse",
       "category": "Saree",
       "bucket": "online",
@@ -358566,11 +358595,27 @@
     },
     {
       "date": "2026-12-28",
-      "title": "Yaira Cupro Satin Fuchsia Kurta Set",
-      "category": "Kurta Sets",
+      "title": "Koyal Cupro Satin Matcha Green Kaftan Set",
+      "category": "Co-ord Sets",
+      "bucket": "app",
+      "units": 1,
+      "revenue": 24950
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Anji Lurex Organza Yellow Saree",
+      "category": "Saree",
       "bucket": "online",
       "units": 1,
-      "revenue": 18950
+      "revenue": 19950
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Maeri Cupro Satin Mustard Kurta Set",
+      "category": "Kurta Sets",
+      "bucket": "stylist",
+      "units": 1,
+      "revenue": 26900
     }
   ],
   "bucketDaily": [
@@ -374291,10 +374336,28 @@
     {
       "date": "2026-12-28",
       "bucket": "online",
-      "revenue": 83250,
-      "orders": 4,
+      "revenue": 60300,
+      "orders": 3,
+      "newCustomers": 2,
+      "returningCustomers": 1,
+      "waived": 0
+    },
+    {
+      "date": "2026-12-28",
+      "bucket": "app",
+      "revenue": 24950,
+      "orders": 1,
+      "newCustomers": 0,
+      "returningCustomers": 1,
+      "waived": 0
+    },
+    {
+      "date": "2026-12-28",
+      "bucket": "stylist",
+      "revenue": 26900,
+      "orders": 1,
       "newCustomers": 1,
-      "returningCustomers": 3,
+      "returningCustomers": 0,
       "waived": 0
     }
   ],
@@ -391224,6 +391287,12 @@
       "stylist": "Nidhi Singh",
       "revenue": 10900,
       "orders": 1
+    },
+    {
+      "date": "2026-12-28",
+      "stylist": "Anjali",
+      "revenue": 26900,
+      "orders": 1
     }
   ],
   "storeDaily": [
@@ -406450,5 +406519,5 @@
       "orders": 1
     }
   ],
-  "mergedFrom": "2026-12-26 → 2026-12-27 IST"
+  "mergedFrom": "2026-12-27 → 2026-12-28 IST"
 }
