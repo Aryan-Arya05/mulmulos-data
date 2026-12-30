@@ -2,8 +2,8 @@
   "source": "Shopify Admin API",
   "account": "shopmulmul.myshopify.com",
   "range": "2026-12-29 → 2026-12-30 IST",
-  "fetchedAt": "2026-12-29T21:00:16.194Z",
-  "rowCount": 91,
+  "fetchedAt": "2026-12-30T04:06:23.385Z",
+  "rowCount": 92,
   "currency": "INR",
   "truncated": false,
   "rebookWindowDays": 3,
@@ -17,16 +17,16 @@
     "note": "Retail proper is not in Shopify — it lives in eRetail. Re-books are labelled, never subtracted, so totals reconcile against Shopify's own reports."
   },
   "totals": {
-    "revenue": 1919951.5,
-    "orders": 88,
-    "digitalRevenue": 529545,
-    "digitalShare": 0.27581165461731716,
+    "revenue": 1945851.5,
+    "orders": 89,
+    "digitalRevenue": 555445,
+    "digitalShare": 0.2854508681674835,
     "newCustomers": 49,
-    "returningCustomers": 39,
-    "newCustomerShare": 0.5568181818181818,
+    "returningCustomers": 40,
+    "newCustomerShare": 0.550561797752809,
     "rebookOrders": 4,
     "rebookValue": 78412,
-    "revenueExcludingRebooks": 1841539.5,
+    "revenueExcludingRebooks": 1867439.5,
     "giftGrossValue": 99500,
     "giftCashReceived": 29850,
     "giftValueWaived": 69650
@@ -36,56 +36,56 @@
       "bucket": "retail_assist",
       "revenue": 766950,
       "orders": 35,
-      "share": 0.3994632156072693,
+      "share": 0.39414621311030157,
       "aov": 21912.85714285714
     },
     {
       "bucket": "stylist",
       "revenue": 487694.5,
       "orders": 17,
-      "share": 0.25401396858201886,
+      "share": 0.2506329491227876,
       "aov": 28687.91176470588
     },
     {
       "bucket": "online",
-      "revenue": 365495,
-      "orders": 18,
-      "share": 0.1903667879110488,
-      "aov": 20305.277777777777
+      "revenue": 391395,
+      "orders": 19,
+      "share": 0.20114330410105807,
+      "aov": 20599.736842105263
     },
     {
       "bucket": "app",
       "revenue": 164050,
       "orders": 8,
-      "share": 0.08544486670626836,
+      "share": 0.08430756406642542,
       "aov": 20506.25
     },
     {
       "bucket": "other_to_draft",
       "revenue": 58512,
       "orders": 3,
-      "share": 0.03047576983064416,
+      "share": 0.030070126111884695,
       "aov": 19504
     },
     {
       "bucket": "gift",
       "revenue": 29850,
       "orders": 5,
-      "share": 0.0155472677304609,
+      "share": 0.015340327871885393,
       "aov": 5970
     },
     {
       "bucket": "draft_unclassified",
       "revenue": 27500,
       "orders": 1,
-      "share": 0.01432327847864907,
+      "share": 0.014132630367733611,
       "aov": 27500
     },
     {
       "bucket": "online_to_draft",
       "revenue": 19900,
       "orders": 1,
-      "share": 0.0103648451536406,
+      "share": 0.010226885247923595,
       "aov": 19900
     }
   ],
@@ -9757,20 +9757,20 @@
   ],
   "actualRevenue": {
     "online": {
-      "orders": 18,
-      "grossSales": 365995,
+      "orders": 19,
+      "grossSales": 391895,
       "discounts": 500,
-      "tax": 59801.48000000001,
+      "tax": 63752.33000000001,
       "shipping": 0,
-      "netTotal": 365495,
+      "netTotal": 391395,
       "reversals": 3805.93,
       "reversalCount": 1,
       "rebookedNotReversed": 0,
       "rebookedCount": 0,
       "cancelledOtherDay": 0,
       "cancelledOtherDayCount": 0,
-      "grossPlusTax": 425796.48,
-      "actual": 421990.55
+      "grossPlusTax": 455647.33,
+      "actual": 451841.4
     },
     "app": {
       "orders": 8,
@@ -17681,12 +17681,12 @@
     {
       "date": "2026-12-30",
       "bucket": "online",
-      "orders": 1,
-      "grossSales": 13900,
+      "orders": 2,
+      "grossSales": 39800,
       "discounts": 0,
-      "tax": 2120.34,
+      "tax": 6071.1900000000005,
       "shipping": 0,
-      "netTotal": 13900,
+      "netTotal": 39800,
       "reversals": 0,
       "reversalCount": 0,
       "rebookedNotReversed": 0,
@@ -117565,6 +117565,16 @@
       "total": 13900,
       "cancelledAt": null,
       "state": "counted"
+    },
+    {
+      "name": "#ML257777",
+      "date": "2026-12-30",
+      "bucket": "online",
+      "gross": 25900,
+      "tax": 3950.85,
+      "total": 25900,
+      "cancelledAt": null,
+      "state": "counted"
     }
   ],
   "products": [
@@ -117659,6 +117669,18 @@
       "revenue": 39800,
       "byBucket": {
         "gift": 1,
+        "online": 1
+      },
+      "digitalUnits": 1,
+      "digitalShare": 0.5
+    },
+    {
+      "title": "Rimya Bemberg Raw Silk Red Kurta Set",
+      "category": "Kurta Sets",
+      "units": 2,
+      "revenue": 51800,
+      "byBucket": {
+        "retail_assist": 1,
         "online": 1
       },
       "digitalUnits": 1,
@@ -118067,17 +118089,6 @@
       "category": "Mulmul Studio Jewellery",
       "units": 1,
       "revenue": 2800,
-      "byBucket": {
-        "retail_assist": 1
-      },
-      "digitalUnits": 0,
-      "digitalShare": 0
-    },
-    {
-      "title": "Rimya Bemberg Raw Silk Red Kurta Set",
-      "category": "Kurta Sets",
-      "units": 1,
-      "revenue": 25900,
       "byBucket": {
         "retail_assist": 1
       },
@@ -362153,6 +362164,14 @@
       "bucket": "online",
       "units": 1,
       "revenue": 13900
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Rimya Bemberg Raw Silk Red Kurta Set",
+      "category": "Kurta Sets",
+      "bucket": "online",
+      "units": 1,
+      "revenue": 25900
     }
   ],
   "bucketDaily": [
@@ -378026,10 +378045,10 @@
     {
       "date": "2026-12-30",
       "bucket": "online",
-      "revenue": 13900,
-      "orders": 1,
+      "revenue": 39800,
+      "orders": 2,
       "newCustomers": 0,
-      "returningCustomers": 1,
+      "returningCustomers": 2,
       "waived": 0
     }
   ],
@@ -410539,5 +410558,5 @@
       "orders": 1
     }
   ],
-  "mergedFrom": "2026-12-28 → 2026-12-29 IST"
+  "mergedFrom": "2026-12-29 → 2026-12-30 IST"
 }
