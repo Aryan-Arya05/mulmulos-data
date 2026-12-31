@@ -2,8 +2,8 @@
   "source": "Shopify Admin API",
   "account": "shopmulmul.myshopify.com",
   "range": "2026-12-30 → 2026-12-31 IST",
-  "fetchedAt": "2026-12-30T19:46:55.372Z",
-  "rowCount": 89,
+  "fetchedAt": "2026-12-31T04:17:05.177Z",
+  "rowCount": 93,
   "currency": "INR",
   "truncated": false,
   "rebookWindowDays": 3,
@@ -17,16 +17,16 @@
     "note": "Retail proper is not in Shopify — it lives in eRetail. Re-books are labelled, never subtracted, so totals reconcile against Shopify's own reports."
   },
   "totals": {
-    "revenue": 1995139,
-    "orders": 85,
-    "digitalRevenue": 740400,
-    "digitalShare": 0.37110196332185375,
-    "newCustomers": 34,
-    "returningCustomers": 51,
-    "newCustomerShare": 0.4,
+    "revenue": 2079739,
+    "orders": 89,
+    "digitalRevenue": 825000,
+    "digitalShare": 0.39668439164722114,
+    "newCustomers": 35,
+    "returningCustomers": 54,
+    "newCustomerShare": 0.39325842696629215,
     "rebookOrders": 3,
     "rebookValue": 111050,
-    "revenueExcludingRebooks": 1884089,
+    "revenueExcludingRebooks": 1968689,
     "giftGrossValue": 206800,
     "giftCashReceived": 62040,
     "giftValueWaived": 144760
@@ -34,51 +34,51 @@
   "buckets": [
     {
       "bucket": "online",
-      "revenue": 616400,
-      "orders": 26,
-      "share": 0.3089509051750279,
-      "aov": 23707.69230769231
+      "revenue": 701000,
+      "orders": 30,
+      "share": 0.3370615255087297,
+      "aov": 23366.666666666668
     },
     {
       "bucket": "stylist",
       "revenue": 444044,
       "orders": 20,
-      "share": 0.2225629392237834,
+      "share": 0.21350948364193775,
       "aov": 22202.2
     },
     {
       "bucket": "retail_assist",
       "revenue": 327300,
       "orders": 15,
-      "share": 0.16404872041496857,
+      "share": 0.15737551683167936,
       "aov": 21820
     },
     {
       "bucket": "draft_unclassified",
       "revenue": 310305,
       "orders": 4,
-      "share": 0.1555305169213774,
+      "share": 0.1492038183637466,
       "aov": 77576.25
     },
     {
       "bucket": "app",
       "revenue": 124000,
       "orders": 5,
-      "share": 0.06215105814682586,
+      "share": 0.059622866138491416,
       "aov": 24800
     },
     {
       "bucket": "other_to_draft",
       "revenue": 111050,
       "orders": 3,
-      "share": 0.05566028231616945,
+      "share": 0.05339612326354413,
       "aov": 37016.666666666664
     },
     {
       "bucket": "gift",
       "revenue": 62040,
       "orders": 12,
-      "share": 0.03109557780184739,
+      "share": 0.02983066625187103,
       "aov": 5170
     }
   ],
@@ -9727,20 +9727,20 @@
   ],
   "actualRevenue": {
     "online": {
-      "orders": 26,
-      "grossSales": 616900,
-      "discounts": 500,
-      "tax": 97929.40000000001,
+      "orders": 30,
+      "grossSales": 702000,
+      "discounts": 1000,
+      "tax": 110834.49,
       "shipping": 0,
-      "netTotal": 616400,
+      "netTotal": 701000,
       "reversals": 2356.78,
       "reversalCount": 1,
       "rebookedNotReversed": 0,
       "rebookedCount": 0,
       "cancelledOtherDay": 0,
       "cancelledOtherDayCount": 0,
-      "grossPlusTax": 714829.4,
-      "actual": 712472.62
+      "grossPlusTax": 812834.49,
+      "actual": 810477.71
     },
     "app": {
       "orders": 5,
@@ -17667,12 +17667,12 @@
     {
       "date": "2026-12-31",
       "bucket": "online",
-      "orders": 2,
-      "grossSales": 46850,
-      "discounts": 0,
-      "tax": 7296.25,
+      "orders": 6,
+      "grossSales": 131950,
+      "discounts": 500,
+      "tax": 20201.34,
       "shipping": 0,
-      "netTotal": 46850,
+      "netTotal": 131450,
       "reversals": 0,
       "reversalCount": 0,
       "rebookedNotReversed": 0,
@@ -117851,6 +117851,46 @@
       "total": 20950,
       "cancelledAt": null,
       "state": "counted"
+    },
+    {
+      "name": "#ML257864",
+      "date": "2026-12-31",
+      "bucket": "online",
+      "gross": 24900,
+      "tax": 3798.31,
+      "total": 24900,
+      "cancelledAt": null,
+      "state": "counted"
+    },
+    {
+      "name": "#ML257865",
+      "date": "2026-12-31",
+      "bucket": "online",
+      "gross": 26900,
+      "tax": 4027.12,
+      "total": 26400,
+      "cancelledAt": null,
+      "state": "counted"
+    },
+    {
+      "name": "#ML257866",
+      "date": "2026-12-31",
+      "bucket": "online",
+      "gross": 13400,
+      "tax": 2044.07,
+      "total": 13400,
+      "cancelledAt": null,
+      "state": "counted"
+    },
+    {
+      "name": "#ML257867",
+      "date": "2026-12-31",
+      "bucket": "online",
+      "gross": 19900,
+      "tax": 3035.59,
+      "total": 19900,
+      "cancelledAt": null,
+      "state": "counted"
     }
   ],
   "products": [
@@ -118103,6 +118143,18 @@
       },
       "digitalUnits": 1,
       "digitalShare": 0.5
+    },
+    {
+      "title": "Maeri Cupro Satin Red Kurta Set",
+      "category": "Kurta Sets",
+      "units": 2,
+      "revenue": 47800,
+      "byBucket": {
+        "app": 1,
+        "online": 1
+      },
+      "digitalUnits": 2,
+      "digitalShare": 1
     },
     {
       "title": "Aarshika Supima Cotton Yellow Kurta Set",
@@ -118864,17 +118916,6 @@
       "digitalShare": 1
     },
     {
-      "title": "Maeri Cupro Satin Red Kurta Set",
-      "category": "Kurta Sets",
-      "units": 1,
-      "revenue": 20900,
-      "byBucket": {
-        "app": 1
-      },
-      "digitalUnits": 1,
-      "digitalShare": 1
-    },
-    {
       "title": "Moor Denim Long Shirt Co-ord Set",
       "category": "Co-ord Sets",
       "units": 1,
@@ -118945,6 +118986,39 @@
       "category": "Co-ord Sets",
       "units": 1,
       "revenue": 20950,
+      "byBucket": {
+        "online": 1
+      },
+      "digitalUnits": 1,
+      "digitalShare": 1
+    },
+    {
+      "title": "Bela Cupro Satin Red Kurta Set",
+      "category": "Kurta Sets",
+      "units": 1,
+      "revenue": 24900,
+      "byBucket": {
+        "online": 1
+      },
+      "digitalUnits": 1,
+      "digitalShare": 1
+    },
+    {
+      "title": "Alouette Organza Fuchsia Co-Ord Set",
+      "category": "Co-ord Sets",
+      "units": 1,
+      "revenue": 13400,
+      "byBucket": {
+        "online": 1
+      },
+      "digitalUnits": 1,
+      "digitalShare": 1
+    },
+    {
+      "title": "Shaabni Bemberg Raw Silk Mustard Kaftan Set",
+      "category": "Kurta Sets",
+      "units": 1,
+      "revenue": 19900,
       "byBucket": {
         "online": 1
       },
@@ -363190,6 +363264,38 @@
       "bucket": "online",
       "units": 1,
       "revenue": 20950
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Bela Cupro Satin Red Kurta Set",
+      "category": "Kurta Sets",
+      "bucket": "online",
+      "units": 1,
+      "revenue": 24900
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Maeri Cupro Satin Red Kurta Set",
+      "category": "Kurta Sets",
+      "bucket": "online",
+      "units": 1,
+      "revenue": 26900
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Alouette Organza Fuchsia Co-Ord Set",
+      "category": "Co-ord Sets",
+      "bucket": "online",
+      "units": 1,
+      "revenue": 13400
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Shaabni Bemberg Raw Silk Mustard Kaftan Set",
+      "category": "Kurta Sets",
+      "bucket": "online",
+      "units": 1,
+      "revenue": 19900
     }
   ],
   "bucketDaily": [
@@ -379117,10 +379223,10 @@
     {
       "date": "2026-12-31",
       "bucket": "online",
-      "revenue": 46850,
-      "orders": 2,
-      "newCustomers": 1,
-      "returningCustomers": 1,
+      "revenue": 131450,
+      "orders": 6,
+      "newCustomers": 2,
+      "returningCustomers": 4,
       "waived": 0
     }
   ],
@@ -411750,5 +411856,5 @@
       "orders": 1
     }
   ],
-  "mergedFrom": "2026-12-29 → 2026-12-30 IST"
+  "mergedFrom": "2026-12-30 → 2026-12-31 IST"
 }
