@@ -2,8 +2,8 @@
   "source": "Shopify Admin API",
   "account": "shopmulmul.myshopify.com",
   "range": "2026-12-31 → 2027-01-01 IST",
-  "fetchedAt": "2026-12-31T20:18:50.729Z",
-  "rowCount": 84,
+  "fetchedAt": "2027-01-01T04:36:14.670Z",
+  "rowCount": 87,
   "currency": "INR",
   "truncated": false,
   "rebookWindowDays": 3,
@@ -17,16 +17,16 @@
     "note": "Retail proper is not in Shopify — it lives in eRetail. Re-books are labelled, never subtracted, so totals reconcile against Shopify's own reports."
   },
   "totals": {
-    "revenue": 1870840,
-    "orders": 84,
-    "digitalRevenue": 608100,
-    "digitalShare": 0.32504115798251054,
+    "revenue": 1926490,
+    "orders": 87,
+    "digitalRevenue": 663750,
+    "digitalShare": 0.3445385130470441,
     "newCustomers": 50,
-    "returningCustomers": 34,
-    "newCustomerShare": 0.5952380952380952,
+    "returningCustomers": 37,
+    "newCustomerShare": 0.5747126436781609,
     "rebookOrders": 4,
     "rebookValue": 109490,
-    "revenueExcludingRebooks": 1761350,
+    "revenueExcludingRebooks": 1817000,
     "giftGrossValue": 47800,
     "giftCashReceived": 14340,
     "giftValueWaived": 33460
@@ -36,49 +36,49 @@
       "bucket": "retail_assist",
       "revenue": 733145,
       "orders": 30,
-      "share": 0.39188011802185113,
+      "share": 0.38055998214369136,
       "aov": 24438.166666666668
     },
     {
       "bucket": "online",
-      "revenue": 425250,
-      "orders": 21,
-      "share": 0.2273043125013363,
-      "aov": 20250
+      "revenue": 461000,
+      "orders": 23,
+      "share": 0.23929529870386038,
+      "aov": 20043.478260869564
     },
     {
       "bucket": "stylist",
       "revenue": 336550,
       "orders": 16,
-      "share": 0.17989245472621923,
+      "share": 0.17469594962859916,
       "aov": 21034.375
     },
     {
       "bucket": "app",
-      "revenue": 182850,
-      "orders": 9,
-      "share": 0.09773684548117423,
-      "aov": 20316.666666666668
+      "revenue": 202750,
+      "orders": 10,
+      "share": 0.10524321434318372,
+      "aov": 20275
     },
     {
       "bucket": "other_to_draft",
       "revenue": 109490,
       "orders": 4,
-      "share": 0.058524513052960164,
+      "share": 0.05683393113901448,
       "aov": 27372.5
     },
     {
       "bucket": "draft_unclassified",
       "revenue": 69215,
       "orders": 3,
-      "share": 0.03699675012293943,
+      "share": 0.03592803492361756,
       "aov": 23071.666666666668
     },
     {
       "bucket": "gift",
       "revenue": 14340,
       "orders": 1,
-      "share": 0.007665006093519488,
+      "share": 0.0074435891180333145,
       "aov": 14340
     }
   ],
@@ -9727,36 +9727,36 @@
   ],
   "actualRevenue": {
     "online": {
-      "orders": 21,
-      "grossSales": 425750,
+      "orders": 23,
+      "grossSales": 461500,
       "discounts": 500,
-      "tax": 65115.92,
+      "tax": 70683.98999999999,
       "shipping": 0,
-      "netTotal": 425250,
+      "netTotal": 461000,
       "reversals": 0,
       "reversalCount": 0,
       "rebookedNotReversed": 0,
       "rebookedCount": 0,
       "cancelledOtherDay": 0,
       "cancelledOtherDayCount": 0,
-      "grossPlusTax": 490865.92,
-      "actual": 490865.92
+      "grossPlusTax": 532183.99,
+      "actual": 532183.99
     },
     "app": {
-      "orders": 9,
-      "grossSales": 182850,
+      "orders": 10,
+      "grossSales": 202750,
       "discounts": 0,
-      "tax": 28065.120000000003,
+      "tax": 31100.710000000003,
       "shipping": 0,
-      "netTotal": 182850,
+      "netTotal": 202750,
       "reversals": 0,
       "reversalCount": 0,
       "rebookedNotReversed": 0,
       "rebookedCount": 0,
       "cancelledOtherDay": 0,
       "cancelledOtherDayCount": 0,
-      "grossPlusTax": 210915.12,
-      "actual": 210915.12
+      "grossPlusTax": 233850.71,
+      "actual": 233850.71
     }
   },
   "revenueDaily": [
@@ -17699,12 +17699,28 @@
     {
       "date": "2027-01-01",
       "bucket": "online",
-      "orders": 2,
-      "grossSales": 63750,
+      "orders": 4,
+      "grossSales": 99500,
       "discounts": 0,
-      "tax": 9724.58,
+      "tax": 15292.65,
       "shipping": 0,
-      "netTotal": 63750,
+      "netTotal": 99500,
+      "reversals": 0,
+      "reversalCount": 0,
+      "rebookedNotReversed": 0,
+      "rebookedCount": 0,
+      "cancelledOtherDay": 0,
+      "cancelledOtherDayCount": 0
+    },
+    {
+      "date": "2027-01-01",
+      "bucket": "app",
+      "orders": 1,
+      "grossSales": 19900,
+      "discounts": 0,
+      "tax": 3035.59,
+      "shipping": 0,
+      "netTotal": 19900,
       "reversals": 0,
       "reversalCount": 0,
       "rebookedNotReversed": 0,
@@ -118163,6 +118179,36 @@
       "total": 26900,
       "cancelledAt": null,
       "state": "counted"
+    },
+    {
+      "name": "#ML257946",
+      "date": "2027-01-01",
+      "bucket": "app",
+      "gross": 19900,
+      "tax": 3035.59,
+      "total": 19900,
+      "cancelledAt": null,
+      "state": "counted"
+    },
+    {
+      "name": "#ML257947",
+      "date": "2027-01-01",
+      "bucket": "online",
+      "gross": 19850,
+      "tax": 3142.65,
+      "total": 19850,
+      "cancelledAt": null,
+      "state": "counted"
+    },
+    {
+      "name": "#ML257948",
+      "date": "2027-01-01",
+      "bucket": "online",
+      "gross": 15900,
+      "tax": 2425.42,
+      "total": 15900,
+      "cancelledAt": null,
+      "state": "counted"
     }
   ],
   "products": [
@@ -118226,6 +118272,17 @@
       },
       "digitalUnits": 1,
       "digitalShare": 0.5
+    },
+    {
+      "title": "Julie Cupro Satin Printed Wine Kurta with Farshi Salwar",
+      "category": "Kurta Sets",
+      "units": 2,
+      "revenue": 39800,
+      "byBucket": {
+        "app": 2
+      },
+      "digitalUnits": 2,
+      "digitalShare": 1
     },
     {
       "title": "Lali Velvet Purple Kurta Set",
@@ -118405,17 +118462,6 @@
       "revenue": 16950,
       "byBucket": {
         "online": 1
-      },
-      "digitalUnits": 1,
-      "digitalShare": 1
-    },
-    {
-      "title": "Julie Cupro Satin Printed Wine Kurta with Farshi Salwar",
-      "category": "Kurta Sets",
-      "units": 1,
-      "revenue": 19900,
-      "byBucket": {
-        "app": 1
       },
       "digitalUnits": 1,
       "digitalShare": 1
@@ -119261,6 +119307,28 @@
       "category": "Kurta Sets",
       "units": 1,
       "revenue": 18950,
+      "byBucket": {
+        "online": 1
+      },
+      "digitalUnits": 1,
+      "digitalShare": 1
+    },
+    {
+      "title": "Aphinya Pima Satin Red Kurta Set",
+      "category": "Kurta Sets",
+      "units": 1,
+      "revenue": 19850,
+      "byBucket": {
+        "online": 1
+      },
+      "digitalUnits": 1,
+      "digitalShare": 1
+    },
+    {
+      "title": "Bonnie Cupro Satin Printed Black Co-ord Set with Scarf",
+      "category": "Kurta Sets",
+      "units": 1,
+      "revenue": 15900,
       "byBucket": {
         "online": 1
       },
@@ -364367,6 +364435,30 @@
       "bucket": "online",
       "units": 1,
       "revenue": 26900
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Julie Cupro Satin Printed Wine Kurta with Farshi Salwar",
+      "category": "Kurta Sets",
+      "bucket": "app",
+      "units": 1,
+      "revenue": 19900
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Aphinya Pima Satin Red Kurta Set",
+      "category": "Kurta Sets",
+      "bucket": "online",
+      "units": 1,
+      "revenue": 19850
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Bonnie Cupro Satin Printed Black Co-ord Set with Scarf",
+      "category": "Kurta Sets",
+      "bucket": "online",
+      "units": 1,
+      "revenue": 15900
     }
   ],
   "bucketDaily": [
@@ -380357,9 +380449,18 @@
     {
       "date": "2027-01-01",
       "bucket": "online",
-      "revenue": 63750,
-      "orders": 2,
+      "revenue": 99500,
+      "orders": 4,
       "newCustomers": 1,
+      "returningCustomers": 3,
+      "waived": 0
+    },
+    {
+      "date": "2027-01-01",
+      "bucket": "app",
+      "revenue": 19900,
+      "orders": 1,
+      "newCustomers": 0,
       "returningCustomers": 1,
       "waived": 0
     }
@@ -413098,5 +413199,5 @@
       "orders": 1
     }
   ],
-  "mergedFrom": "2026-12-30 → 2026-12-31 IST"
+  "mergedFrom": "2026-12-31 → 2027-01-01 IST"
 }
