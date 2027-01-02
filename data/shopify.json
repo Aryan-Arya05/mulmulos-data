@@ -2,8 +2,8 @@
   "source": "Shopify Admin API",
   "account": "shopmulmul.myshopify.com",
   "range": "2027-01-01 → 2027-01-02 IST",
-  "fetchedAt": "2027-01-02T04:00:36.397Z",
-  "rowCount": 36,
+  "fetchedAt": "2027-01-02T11:11:17.147Z",
+  "rowCount": 76,
   "currency": "INR",
   "truncated": false,
   "rebookWindowDays": 3,
@@ -17,68 +17,166 @@
     "note": "Retail proper is not in Shopify — it lives in eRetail. Re-books are labelled, never subtracted, so totals reconcile against Shopify's own reports."
   },
   "totals": {
-    "revenue": 870724,
-    "orders": 36,
-    "digitalRevenue": 604529,
-    "digitalShare": 0.6942831482766066,
-    "newCustomers": 13,
-    "returningCustomers": 23,
-    "newCustomerShare": 0.3611111111111111,
-    "rebookOrders": 0,
-    "rebookValue": 0,
-    "revenueExcludingRebooks": 870724,
-    "giftGrossValue": 0,
-    "giftCashReceived": 0,
-    "giftValueWaived": 0
+    "revenue": 1799469,
+    "orders": 75,
+    "digitalRevenue": 798679,
+    "digitalShare": 0.44384148879475,
+    "newCustomers": 32,
+    "returningCustomers": 43,
+    "newCustomerShare": 0.4266666666666667,
+    "rebookOrders": 3,
+    "rebookValue": 53007,
+    "revenueExcludingRebooks": 1746462,
+    "giftGrossValue": 88850,
+    "giftCashReceived": 26655,
+    "giftValueWaived": 62195
   },
   "buckets": [
     {
       "bucket": "online",
-      "revenue": 343400,
-      "orders": 17,
-      "share": 0.3943844432908706,
-      "aov": 20200
-    },
-    {
-      "bucket": "app",
-      "revenue": 261129,
-      "orders": 10,
-      "share": 0.299898704985736,
-      "aov": 26112.9
+      "revenue": 496750,
+      "orders": 21,
+      "share": 0.27605365805134735,
+      "aov": 23654.761904761905
     },
     {
       "bucket": "stylist",
-      "revenue": 176145,
-      "orders": 5,
-      "share": 0.20229716879286663,
-      "aov": 35229
+      "revenue": 472248,
+      "orders": 19,
+      "share": 0.2624374190386164,
+      "aov": 24855.157894736843
     },
     {
       "bucket": "retail_assist",
-      "revenue": 90050,
-      "orders": 4,
-      "share": 0.10341968293052678,
-      "aov": 22512.5
+      "revenue": 424980,
+      "orders": 17,
+      "share": 0.23616967005266554,
+      "aov": 24998.823529411766
+    },
+    {
+      "bucket": "app",
+      "revenue": 301929,
+      "orders": 12,
+      "share": 0.16778783074340264,
+      "aov": 25160.75
+    },
+    {
+      "bucket": "other_to_draft",
+      "revenue": 42957,
+      "orders": 2,
+      "share": 0.023872042252464476,
+      "aov": 21478.5
+    },
+    {
+      "bucket": "gift",
+      "revenue": 26655,
+      "orders": 2,
+      "share": 0.014812703080742153,
+      "aov": 13327.5
+    },
+    {
+      "bucket": "draft_unclassified",
+      "revenue": 23900,
+      "orders": 1,
+      "share": 0.013281695878061805,
+      "aov": 23900
+    },
+    {
+      "bucket": "app_to_draft",
+      "revenue": 10050,
+      "orders": 1,
+      "share": 0.00558498090269963,
+      "aov": 10050
     }
   ],
   "stylists": [
     {
       "stylist": "Sagrika",
-      "revenue": 67750,
-      "orders": 2
+      "revenue": 94750,
+      "orders": 3
+    },
+    {
+      "stylist": "Kritika",
+      "revenue": 89250,
+      "orders": 3
     },
     {
       "stylist": "Neha Bhatnagar",
-      "revenue": 56260,
-      "orders": 2
+      "revenue": 75181,
+      "orders": 3
     },
     {
       "stylist": "Kashish",
-      "revenue": 52135,
+      "revenue": 67328,
+      "orders": 2
+    },
+    {
+      "stylist": "Siyal",
+      "revenue": 38529,
+      "orders": 2
+    },
+    {
+      "stylist": "Sherryl",
+      "revenue": 36800,
+      "orders": 1
+    },
+    {
+      "stylist": "Rashika",
+      "revenue": 31800,
+      "orders": 1
+    },
+    {
+      "stylist": "Mohali",
+      "revenue": 26900,
+      "orders": 1
+    },
+    {
+      "stylist": "Nidhi Singh",
+      "revenue": 5666,
+      "orders": 1
+    },
+    {
+      "stylist": "Muskan",
+      "revenue": 4315,
+      "orders": 1
+    },
+    {
+      "stylist": "Shivani",
+      "revenue": 1729,
       "orders": 1
     }
   ],
   "stores": [
+    {
+      "store": "JAIPUR",
+      "revenue": 182750,
+      "orders": 4,
+      "variants": [
+        "JAIPUR"
+      ],
+      "matched": "exact",
+      "merged": false
+    },
+    {
+      "store": "KOLKATA",
+      "revenue": 51450,
+      "orders": 3,
+      "variants": [
+        "KOLKATA"
+      ],
+      "matched": "exact",
+      "merged": false
+    },
+    {
+      "store": "PROMENADE",
+      "revenue": 50880,
+      "orders": 2,
+      "variants": [
+        "PROMENADE"
+      ],
+      "matched": "exact",
+      "merged": false
+    },
     {
       "store": "JUHU",
       "revenue": 30900,
@@ -100,6 +198,26 @@
       "merged": false
     },
     {
+      "store": "KALAGHODA",
+      "revenue": 22800,
+      "orders": 2,
+      "variants": [
+        "KALAGHODA"
+      ],
+      "matched": "exact",
+      "merged": false
+    },
+    {
+      "store": "HYDERABAD",
+      "revenue": 21900,
+      "orders": 1,
+      "variants": [
+        "HYDERABAD"
+      ],
+      "matched": "exact",
+      "merged": false
+    },
+    {
       "store": "GURUGRAM",
       "revenue": 19900,
       "orders": 1,
@@ -118,10 +236,32 @@
       ],
       "matched": "exact",
       "merged": false
+    },
+    {
+      "store": "CHANDIGARH",
+      "revenue": 5150,
+      "orders": 1,
+      "variants": [
+        "CHANDIGAHR"
+      ],
+      "matched": "fuzzy(1)",
+      "merged": false
     }
   ],
-  "nonDigital": [],
-  "unclassified": [],
+  "nonDigital": [
+    {
+      "title": "Mulmul Potli Bag (Colour may vary)",
+      "units": 14,
+      "digitalShare": 0
+    }
+  ],
+  "unclassified": [
+    {
+      "name": "#ML258016",
+      "amount": 23900,
+      "note": "CODE :Muskaanmuls50k\nproper qc "
+    }
+  ],
   "fakeOrders": [
     {
       "name": "#ML227525",
@@ -9737,36 +9877,36 @@
   ],
   "actualRevenue": {
     "online": {
-      "orders": 17,
-      "grossSales": 343400,
+      "orders": 21,
+      "grossSales": 496750,
       "discounts": 0,
-      "tax": 52774.469999999994,
+      "tax": 76730.45999999999,
       "shipping": 0,
-      "netTotal": 343400,
+      "netTotal": 496750,
       "reversals": 0,
       "reversalCount": 0,
       "rebookedNotReversed": 0,
       "rebookedCount": 0,
       "cancelledOtherDay": 0,
       "cancelledOtherDayCount": 0,
-      "grossPlusTax": 396174.47,
-      "actual": 396174.47
+      "grossPlusTax": 573480.46,
+      "actual": 573480.46
     },
     "app": {
-      "orders": 10,
-      "grossSales": 261550,
+      "orders": 12,
+      "grossSales": 302350,
       "discounts": 421,
-      "tax": 39833.23,
+      "tax": 46056.96000000001,
       "shipping": 0,
-      "netTotal": 261129,
+      "netTotal": 301929,
       "reversals": 0,
       "reversalCount": 0,
       "rebookedNotReversed": 0,
       "rebookedCount": 0,
       "cancelledOtherDay": 0,
       "cancelledOtherDayCount": 0,
-      "grossPlusTax": 301383.23,
-      "actual": 301383.23
+      "grossPlusTax": 348406.96,
+      "actual": 348406.96
     }
   },
   "revenueDaily": [
@@ -17741,12 +17881,12 @@
     {
       "date": "2027-01-02",
       "bucket": "app",
-      "orders": 1,
-      "grossSales": 26900,
+      "orders": 3,
+      "grossSales": 67700,
       "discounts": 0,
-      "tax": 4103.39,
+      "tax": 10327.12,
       "shipping": 0,
-      "netTotal": 26900,
+      "netTotal": 67700,
       "reversals": 0,
       "reversalCount": 0,
       "rebookedNotReversed": 0,
@@ -17757,12 +17897,12 @@
     {
       "date": "2027-01-02",
       "bucket": "online",
-      "orders": 2,
-      "grossSales": 23900,
+      "orders": 6,
+      "grossSales": 177250,
       "discounts": 0,
-      "tax": 3737.91,
+      "tax": 27693.899999999998,
       "shipping": 0,
-      "netTotal": 23900,
+      "netTotal": 177250,
       "reversals": 0,
       "reversalCount": 0,
       "rebookedNotReversed": 0,
@@ -118471,19 +118611,107 @@
       "total": 7950,
       "cancelledAt": null,
       "state": "counted"
+    },
+    {
+      "name": "#ML257980",
+      "date": "2027-01-02",
+      "bucket": "online",
+      "gross": 20850,
+      "tax": 3300.97,
+      "total": 20850,
+      "cancelledAt": null,
+      "state": "counted"
+    },
+    {
+      "name": "#ML257981",
+      "date": "2027-01-02",
+      "bucket": "online",
+      "gross": 76700,
+      "tax": 12143.15,
+      "total": 76700,
+      "cancelledAt": null,
+      "state": "counted"
+    },
+    {
+      "name": "#ML257989",
+      "date": "2027-01-02",
+      "bucket": "app",
+      "gross": 16850,
+      "tax": 2570.34,
+      "total": 16850,
+      "cancelledAt": null,
+      "state": "counted"
+    },
+    {
+      "name": "#ML258007",
+      "date": "2027-01-02",
+      "bucket": "online",
+      "gross": 24850,
+      "tax": 3790.68,
+      "total": 24850,
+      "cancelledAt": null,
+      "state": "counted"
+    },
+    {
+      "name": "#ML258008",
+      "date": "2027-01-02",
+      "bucket": "online",
+      "gross": 30950,
+      "tax": 4721.19,
+      "total": 30950,
+      "cancelledAt": null,
+      "state": "counted"
+    },
+    {
+      "name": "#ML258018",
+      "date": "2027-01-02",
+      "bucket": "app",
+      "gross": 23950,
+      "tax": 3653.39,
+      "total": 23950,
+      "cancelledAt": null,
+      "state": "counted"
     }
   ],
   "products": [
     {
       "title": "Mulmul Potli Bag (Colour may vary)",
       "category": "Potli Bag",
-      "units": 4,
+      "units": 14,
       "revenue": 0,
       "byBucket": {
-        "stylist": 4
+        "stylist": 12,
+        "other_to_draft": 2
       },
       "digitalUnits": 0,
       "digitalShare": 0
+    },
+    {
+      "title": "Koyal Cupro Satin Matcha Green Kaftan Set",
+      "category": "Co-ord Sets",
+      "units": 4,
+      "revenue": 99800,
+      "byBucket": {
+        "app": 1,
+        "stylist": 1,
+        "retail_assist": 1,
+        "online": 1
+      },
+      "digitalUnits": 2,
+      "digitalShare": 0.5
+    },
+    {
+      "title": "Julie Cupro Satin Printed Wine Kurta with Farshi Salwar",
+      "category": "Kurta Sets",
+      "units": 3,
+      "revenue": 59700,
+      "byBucket": {
+        "app": 1,
+        "stylist": 1,
+        "other_to_draft": 1
+      },
+      "digitalUnits": 1,
+      "digitalShare": 0.3333333333333333
     },
     {
       "title": "Bonnie Cupro Satin Printed Black Co-ord Set with Scarf",
@@ -118499,17 +118727,15 @@
       "digitalShare": 0.6666666666666666
     },
     {
-      "title": "Koyal Cupro Satin Matcha Green Kaftan Set",
-      "category": "Co-ord Sets",
+      "title": "Avel Wool Orange Kaftan Set",
+      "category": "Kurta Sets",
       "units": 3,
-      "revenue": 74850,
+      "revenue": 81000,
       "byBucket": {
-        "app": 1,
-        "stylist": 1,
-        "retail_assist": 1
+        "stylist": 3
       },
-      "digitalUnits": 1,
-      "digitalShare": 0.3333333333333333
+      "digitalUnits": 0,
+      "digitalShare": 0
     },
     {
       "title": "Leni Denim Kurta Set with Off White Shawl",
@@ -118524,16 +118750,15 @@
       "digitalShare": 1
     },
     {
-      "title": "Julie Cupro Satin Printed Wine Kurta with Farshi Salwar",
+      "title": "Maeri Cupro Satin Red Kurta Set",
       "category": "Kurta Sets",
       "units": 2,
-      "revenue": 39800,
+      "revenue": 53800,
       "byBucket": {
-        "app": 1,
-        "stylist": 1
+        "online": 2
       },
-      "digitalUnits": 1,
-      "digitalShare": 0.5
+      "digitalUnits": 2,
+      "digitalShare": 1
     },
     {
       "title": "Alouette Organza Fuchsia Co-Ord Set",
@@ -118548,21 +118773,22 @@
       "digitalShare": 0.5
     },
     {
+      "title": "Angie Cupro Satin Printed Pink Co-ord Set with Scarf",
+      "category": "Kurta Sets",
+      "units": 2,
+      "revenue": 29800,
+      "byBucket": {
+        "stylist": 1,
+        "other_to_draft": 1
+      },
+      "digitalUnits": 0,
+      "digitalShare": 0
+    },
+    {
       "title": "Maru Denim Co-ord Set",
       "category": "Co-ord Sets",
       "units": 1,
       "revenue": 17900,
-      "byBucket": {
-        "online": 1
-      },
-      "digitalUnits": 1,
-      "digitalShare": 1
-    },
-    {
-      "title": "Maeri Cupro Satin Red Kurta Set",
-      "category": "Kurta Sets",
-      "units": 1,
-      "revenue": 26900,
       "byBucket": {
         "online": 1
       },
@@ -118607,17 +118833,6 @@
       "category": "Kurta Sets",
       "units": 1,
       "revenue": 30900,
-      "byBucket": {
-        "stylist": 1
-      },
-      "digitalUnits": 0,
-      "digitalShare": 0
-    },
-    {
-      "title": "Avel Wool Orange Kaftan Set",
-      "category": "Kurta Sets",
-      "units": 1,
-      "revenue": 27000,
       "byBucket": {
         "stylist": 1
       },
@@ -118931,9 +119146,494 @@
       },
       "digitalUnits": 1,
       "digitalShare": 1
+    },
+    {
+      "title": "Mirik Supima Cotton Yellow Saree",
+      "category": "Saree",
+      "units": 1,
+      "revenue": 20850,
+      "byBucket": {
+        "online": 1
+      },
+      "digitalUnits": 1,
+      "digitalShare": 1
+    },
+    {
+      "title": "Dariya Bemberg Giraffe Lime Kurta Set",
+      "category": "Kurta Sets",
+      "units": 1,
+      "revenue": 24850,
+      "byBucket": {
+        "online": 1
+      },
+      "digitalUnits": 1,
+      "digitalShare": 1
+    },
+    {
+      "title": "Asti Supima Cotton Black Kurta Set",
+      "category": "Kurta Sets",
+      "units": 1,
+      "revenue": 13850,
+      "byBucket": {
+        "stylist": 1
+      },
+      "digitalUnits": 0,
+      "digitalShare": 0
+    },
+    {
+      "title": "Saeli Lawn Printed Black Kurta Set",
+      "category": "Kurta Sets",
+      "units": 1,
+      "revenue": 17900,
+      "byBucket": {
+        "stylist": 1
+      },
+      "digitalUnits": 0,
+      "digitalShare": 0
+    },
+    {
+      "title": "Elaine Cupro Satin Black Kurta with Farshi Salwar",
+      "category": "Kurta Sets",
+      "units": 1,
+      "revenue": 22900,
+      "byBucket": {
+        "stylist": 1
+      },
+      "digitalUnits": 0,
+      "digitalShare": 0
+    },
+    {
+      "title": "Arlette Cupro Satin Lime Long Kaftan Set",
+      "category": "Co-ord Sets",
+      "units": 1,
+      "revenue": 16900,
+      "byBucket": {
+        "stylist": 1
+      },
+      "digitalUnits": 0,
+      "digitalShare": 0
+    },
+    {
+      "title": "Elodie Cupro Satin Light Blue Co-ord Set",
+      "category": "Co-ord Sets",
+      "units": 1,
+      "revenue": 14900,
+      "byBucket": {
+        "stylist": 1
+      },
+      "digitalUnits": 0,
+      "digitalShare": 0
+    },
+    {
+      "title": "Mulmul Bemberg Yaira Matcha Green Dupatta",
+      "category": "Dupatta",
+      "units": 1,
+      "revenue": 4950,
+      "byBucket": {
+        "stylist": 1
+      },
+      "digitalUnits": 0,
+      "digitalShare": 0
+    },
+    {
+      "title": "Mulmul HO Silk Saathiya Teal Blue Dupatta",
+      "category": "Kurta Sets",
+      "units": 1,
+      "revenue": 6450,
+      "byBucket": {
+        "stylist": 1
+      },
+      "digitalUnits": 0,
+      "digitalShare": 0
+    },
+    {
+      "title": "Zoa Supima Cotton Green Kurta With Farshi Salwar",
+      "category": "Kurta Sets",
+      "units": 1,
+      "revenue": 16850,
+      "byBucket": {
+        "app": 1
+      },
+      "digitalUnits": 1,
+      "digitalShare": 1
+    },
+    {
+      "title": "Sorelle Supima Cotton Yellow Co-ord Set",
+      "category": "Co-ord Sets",
+      "units": 1,
+      "revenue": 13900,
+      "byBucket": {
+        "retail_assist": 1
+      },
+      "digitalUnits": 0,
+      "digitalShare": 0
+    },
+    {
+      "title": "Bhuvi Denim Short Kurta with Balloon Pants",
+      "category": "Kurta Sets",
+      "units": 1,
+      "revenue": 13950,
+      "byBucket": {
+        "retail_assist": 1
+      },
+      "digitalUnits": 0,
+      "digitalShare": 0
+    },
+    {
+      "title": "Taal Cupro Satin Navy Ajrakh Print Lehenga",
+      "category": "Lehenga",
+      "units": 1,
+      "revenue": 69950,
+      "byBucket": {
+        "retail_assist": 1
+      },
+      "digitalUnits": 0,
+      "digitalShare": 0
+    },
+    {
+      "title": "Reja Organza Electric Blue Co-ord Set",
+      "category": "Co-ord Sets",
+      "units": 1,
+      "revenue": 21900,
+      "byBucket": {
+        "retail_assist": 1
+      },
+      "digitalUnits": 0,
+      "digitalShare": 0
+    },
+    {
+      "title": "Runa Cupro Satin Black Kurta Set",
+      "category": "Kurta Sets",
+      "units": 1,
+      "revenue": 21950,
+      "byBucket": {
+        "retail_assist": 1
+      },
+      "digitalUnits": 0,
+      "digitalShare": 0
+    },
+    {
+      "title": "Mulmul Kora Green Kurta",
+      "category": "Kurta",
+      "units": 1,
+      "revenue": 6950,
+      "byBucket": {
+        "retail_assist": 1
+      },
+      "digitalUnits": 0,
+      "digitalShare": 0
+    },
+    {
+      "title": "Mulmul Organza Rivona White Dupatta",
+      "category": "Dupatta",
+      "units": 1,
+      "revenue": 4450,
+      "byBucket": {
+        "retail_assist": 1
+      },
+      "digitalUnits": 0,
+      "digitalShare": 0
+    },
+    {
+      "title": "Mulmul Zoa Pink Kurta",
+      "category": "Pajama",
+      "units": 1,
+      "revenue": 7950,
+      "byBucket": {
+        "retail_assist": 1
+      },
+      "digitalUnits": 0,
+      "digitalShare": 0
+    },
+    {
+      "title": "Mulmul Supima Cotton Floral Lace Flared White Pant",
+      "category": "Pajama",
+      "units": 1,
+      "revenue": 3450,
+      "byBucket": {
+        "retail_assist": 1
+      },
+      "digitalUnits": 0,
+      "digitalShare": 0
+    },
+    {
+      "title": "Mulmul Ira Gold Clutch Bag",
+      "category": "Clutch Bag",
+      "units": 1,
+      "revenue": 5150,
+      "byBucket": {
+        "retail_assist": 1
+      },
+      "digitalUnits": 0,
+      "digitalShare": 0
+    },
+    {
+      "title": "Muski Denim Blue Garara Set",
+      "category": "Kurta Sets",
+      "units": 1,
+      "revenue": 21900,
+      "byBucket": {
+        "retail_assist": 1
+      },
+      "digitalUnits": 0,
+      "digitalShare": 0
+    },
+    {
+      "title": "Beri Denim Short Kurta with Garara",
+      "category": "Kurta Sets",
+      "units": 1,
+      "revenue": 19950,
+      "byBucket": {
+        "retail_assist": 1
+      },
+      "digitalUnits": 0,
+      "digitalShare": 0
+    },
+    {
+      "title": "Mrina Cupro Satin Off White Long Shirt Co-ord Set",
+      "category": "Co-ord Sets",
+      "units": 1,
+      "revenue": 13950,
+      "byBucket": {
+        "retail_assist": 1
+      },
+      "digitalUnits": 0,
+      "digitalShare": 0
+    },
+    {
+      "title": "Avika Supima Cotton Light Blue Kurta Set",
+      "category": "Kurta Sets",
+      "units": 1,
+      "revenue": 17550,
+      "byBucket": {
+        "retail_assist": 1
+      },
+      "digitalUnits": 0,
+      "digitalShare": 0
+    },
+    {
+      "title": "Celestine Cupro Satin Printed Navy Kaftan Set",
+      "category": "Kurta Sets",
+      "units": 1,
+      "revenue": 14900,
+      "byBucket": {
+        "stylist": 1
+      },
+      "digitalUnits": 0,
+      "digitalShare": 0
+    },
+    {
+      "title": "Sehar Lawn Printed Mustard Kurta Set",
+      "category": "Kurta Sets",
+      "units": 1,
+      "revenue": 18900,
+      "byBucket": {
+        "stylist": 1
+      },
+      "digitalUnits": 0,
+      "digitalShare": 0
+    },
+    {
+      "title": "Arohi Lawn Printed White Long Kurta Set",
+      "category": "Kurta Sets",
+      "units": 1,
+      "revenue": 17900,
+      "byBucket": {
+        "stylist": 1
+      },
+      "digitalUnits": 0,
+      "digitalShare": 0
+    },
+    {
+      "title": "Saaj Cupro Satin Orange Kurta Set",
+      "category": "Kurta Sets",
+      "units": 1,
+      "revenue": 22900,
+      "byBucket": {
+        "other_to_draft": 1
+      },
+      "digitalUnits": 0,
+      "digitalShare": 0
+    },
+    {
+      "title": "Nidha Supima Cotton Light Pink Co-ord Set",
+      "category": "Co-ord Sets",
+      "units": 1,
+      "revenue": 11950,
+      "byBucket": {
+        "online": 1
+      },
+      "digitalUnits": 1,
+      "digitalShare": 1
+    },
+    {
+      "title": "Isola Cupro Satin Printed Yellow Co-Ord Set",
+      "category": "Co-ord Sets",
+      "units": 1,
+      "revenue": 12900,
+      "byBucket": {
+        "online": 1
+      },
+      "digitalUnits": 1,
+      "digitalShare": 1
+    },
+    {
+      "title": "Piya Banarasi Fuchsia Kurta with Velvet Pants",
+      "category": "Kurta Sets",
+      "units": 1,
+      "revenue": 30950,
+      "byBucket": {
+        "online": 1
+      },
+      "digitalUnits": 1,
+      "digitalShare": 1
+    },
+    {
+      "title": "Abeer Cupro Satin Yellow Lehenga",
+      "category": "Lehenga",
+      "units": 1,
+      "revenue": 69950,
+      "byBucket": {
+        "gift": 1
+      },
+      "digitalUnits": 0,
+      "digitalShare": 0
+    },
+    {
+      "title": "Mulmul kissa Red Dupatta",
+      "category": "Dupatta",
+      "units": 1,
+      "revenue": 4950,
+      "byBucket": {
+        "retail_assist": 1
+      },
+      "digitalUnits": 0,
+      "digitalShare": 0
+    },
+    {
+      "title": "Mulmul Taal Red Lehenga",
+      "category": "Lehenga",
+      "units": 1,
+      "revenue": 64000,
+      "byBucket": {
+        "retail_assist": 1
+      },
+      "digitalUnits": 0,
+      "digitalShare": 0
+    },
+    {
+      "title": "Airavi Lurex Organza Champagne Anarkali Set",
+      "category": "Kurta Sets",
+      "units": 1,
+      "revenue": 32900,
+      "byBucket": {
+        "retail_assist": 1
+      },
+      "digitalUnits": 0,
+      "digitalShare": 0
+    },
+    {
+      "title": "Mulmul Organza Khwab Purple Kurta",
+      "category": "Kurta",
+      "units": 1,
+      "revenue": 10050,
+      "byBucket": {
+        "app_to_draft": 1
+      },
+      "digitalUnits": 0,
+      "digitalShare": 0
+    },
+    {
+      "title": "Suzanne Cupro Satin Printed Yellow Kaftan Set",
+      "category": "Kurta Sets",
+      "units": 1,
+      "revenue": 18900,
+      "byBucket": {
+        "gift": 1
+      },
+      "digitalUnits": 0,
+      "digitalShare": 0
+    },
+    {
+      "title": "Taira Banarsi Purple Kurta Set",
+      "category": "Kurta Sets",
+      "units": 1,
+      "revenue": 26900,
+      "byBucket": {
+        "stylist": 1
+      },
+      "digitalUnits": 0,
+      "digitalShare": 0
+    },
+    {
+      "title": "Mulmul Cupro Satin Printed Kaina Red Kurta",
+      "category": "Kurta",
+      "units": 1,
+      "revenue": 10756,
+      "byBucket": {
+        "stylist": 1
+      },
+      "digitalUnits": 0,
+      "digitalShare": 0
+    },
+    {
+      "title": "Mulmul Organza Kaina Red Dupatta",
+      "category": "Dupatta",
+      "units": 1,
+      "revenue": 4437,
+      "byBucket": {
+        "stylist": 1
+      },
+      "digitalUnits": 0,
+      "digitalShare": 0
+    },
+    {
+      "title": "Yaira Cupro Satin Fuchsia Kurta Set",
+      "category": "Kurta Sets",
+      "units": 1,
+      "revenue": 23900,
+      "byBucket": {
+        "draft_unclassified": 1
+      },
+      "digitalUnits": 0,
+      "digitalShare": 0
+    },
+    {
+      "title": "Alora Wool Yellow Kurta with Salwar & Teal Blue Shawl",
+      "category": "Kurta Sets",
+      "units": 1,
+      "revenue": 32950,
+      "byBucket": {
+        "stylist": 1
+      },
+      "digitalUnits": 0,
+      "digitalShare": 0
+    },
+    {
+      "title": "Aurel Wool Red Kurta with Farshi Salwar & Teal Blue Shawl",
+      "category": "Kurta Sets",
+      "units": 1,
+      "revenue": 23950,
+      "byBucket": {
+        "app": 1
+      },
+      "digitalUnits": 1,
+      "digitalShare": 1
+    },
+    {
+      "title": "Sadie Supima Cotton Yellow Kurta with Farshi Salwar",
+      "category": "Kurta Sets",
+      "units": 1,
+      "revenue": 19900,
+      "byBucket": {
+        "stylist": 1
+      },
+      "digitalUnits": 0,
+      "digitalShare": 0
     }
   ],
   "categories": [
+    "Clutch Bag",
     "Co-ord Sets",
     "Dupatta",
     "Heels",
@@ -118941,6 +119641,8 @@
     "Kids",
     "Kurta",
     "Kurta Sets",
+    "Lehenga",
+    "Pajama",
     "Potli Bag",
     "Saree"
   ],
@@ -363267,6 +363969,30 @@
     },
     {
       "date": "2027-01-02",
+      "title": "Mulmul Potli Bag (Colour may vary)",
+      "category": "Potli Bag",
+      "bucket": "stylist",
+      "units": 8,
+      "revenue": 0
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Avel Wool Orange Kaftan Set",
+      "category": "Kurta Sets",
+      "bucket": "stylist",
+      "units": 2,
+      "revenue": 54000
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Mulmul Potli Bag (Colour may vary)",
+      "category": "Potli Bag",
+      "bucket": "other_to_draft",
+      "units": 2,
+      "revenue": 0
+    },
+    {
+      "date": "2027-01-02",
       "title": "Leni Denim Kurta Set with Off White Shawl",
       "category": "Kurta Sets",
       "bucket": "app",
@@ -363288,6 +364014,398 @@
       "bucket": "online",
       "units": 1,
       "revenue": 7950
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Mirik Supima Cotton Yellow Saree",
+      "category": "Saree",
+      "bucket": "online",
+      "units": 1,
+      "revenue": 20850
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Dariya Bemberg Giraffe Lime Kurta Set",
+      "category": "Kurta Sets",
+      "bucket": "online",
+      "units": 1,
+      "revenue": 24850
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Koyal Cupro Satin Matcha Green Kaftan Set",
+      "category": "Co-ord Sets",
+      "bucket": "online",
+      "units": 1,
+      "revenue": 24950
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Maeri Cupro Satin Red Kurta Set",
+      "category": "Kurta Sets",
+      "bucket": "online",
+      "units": 1,
+      "revenue": 26900
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Asti Supima Cotton Black Kurta Set",
+      "category": "Kurta Sets",
+      "bucket": "stylist",
+      "units": 1,
+      "revenue": 13850
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Saeli Lawn Printed Black Kurta Set",
+      "category": "Kurta Sets",
+      "bucket": "stylist",
+      "units": 1,
+      "revenue": 17900
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Elaine Cupro Satin Black Kurta with Farshi Salwar",
+      "category": "Kurta Sets",
+      "bucket": "stylist",
+      "units": 1,
+      "revenue": 22900
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Arlette Cupro Satin Lime Long Kaftan Set",
+      "category": "Co-ord Sets",
+      "bucket": "stylist",
+      "units": 1,
+      "revenue": 16900
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Elodie Cupro Satin Light Blue Co-ord Set",
+      "category": "Co-ord Sets",
+      "bucket": "stylist",
+      "units": 1,
+      "revenue": 14900
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Angie Cupro Satin Printed Pink Co-ord Set with Scarf",
+      "category": "Kurta Sets",
+      "bucket": "stylist",
+      "units": 1,
+      "revenue": 14900
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Mulmul Bemberg Yaira Matcha Green Dupatta",
+      "category": "Dupatta",
+      "bucket": "stylist",
+      "units": 1,
+      "revenue": 4950
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Mulmul HO Silk Saathiya Teal Blue Dupatta",
+      "category": "Kurta Sets",
+      "bucket": "stylist",
+      "units": 1,
+      "revenue": 6450
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Zoa Supima Cotton Green Kurta With Farshi Salwar",
+      "category": "Kurta Sets",
+      "bucket": "app",
+      "units": 1,
+      "revenue": 16850
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Sorelle Supima Cotton Yellow Co-ord Set",
+      "category": "Co-ord Sets",
+      "bucket": "retail_assist",
+      "units": 1,
+      "revenue": 13900
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Bhuvi Denim Short Kurta with Balloon Pants",
+      "category": "Kurta Sets",
+      "bucket": "retail_assist",
+      "units": 1,
+      "revenue": 13950
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Taal Cupro Satin Navy Ajrakh Print Lehenga",
+      "category": "Lehenga",
+      "bucket": "retail_assist",
+      "units": 1,
+      "revenue": 69950
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Reja Organza Electric Blue Co-ord Set",
+      "category": "Co-ord Sets",
+      "bucket": "retail_assist",
+      "units": 1,
+      "revenue": 21900
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Runa Cupro Satin Black Kurta Set",
+      "category": "Kurta Sets",
+      "bucket": "retail_assist",
+      "units": 1,
+      "revenue": 21950
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Mulmul Kora Green Kurta",
+      "category": "Kurta",
+      "bucket": "retail_assist",
+      "units": 1,
+      "revenue": 6950
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Mulmul Organza Rivona White Dupatta",
+      "category": "Dupatta",
+      "bucket": "retail_assist",
+      "units": 1,
+      "revenue": 4450
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Mulmul Zoa Pink Kurta",
+      "category": "Pajama",
+      "bucket": "retail_assist",
+      "units": 1,
+      "revenue": 7950
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Mulmul Supima Cotton Floral Lace Flared White Pant",
+      "category": "Pajama",
+      "bucket": "retail_assist",
+      "units": 1,
+      "revenue": 3450
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Mulmul Ira Gold Clutch Bag",
+      "category": "Clutch Bag",
+      "bucket": "retail_assist",
+      "units": 1,
+      "revenue": 5150
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Muski Denim Blue Garara Set",
+      "category": "Kurta Sets",
+      "bucket": "retail_assist",
+      "units": 1,
+      "revenue": 21900
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Beri Denim Short Kurta with Garara",
+      "category": "Kurta Sets",
+      "bucket": "retail_assist",
+      "units": 1,
+      "revenue": 19950
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Mrina Cupro Satin Off White Long Shirt Co-ord Set",
+      "category": "Co-ord Sets",
+      "bucket": "retail_assist",
+      "units": 1,
+      "revenue": 13950
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Avika Supima Cotton Light Blue Kurta Set",
+      "category": "Kurta Sets",
+      "bucket": "retail_assist",
+      "units": 1,
+      "revenue": 17550
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Celestine Cupro Satin Printed Navy Kaftan Set",
+      "category": "Kurta Sets",
+      "bucket": "stylist",
+      "units": 1,
+      "revenue": 14900
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Sehar Lawn Printed Mustard Kurta Set",
+      "category": "Kurta Sets",
+      "bucket": "stylist",
+      "units": 1,
+      "revenue": 18900
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Arohi Lawn Printed White Long Kurta Set",
+      "category": "Kurta Sets",
+      "bucket": "stylist",
+      "units": 1,
+      "revenue": 17900
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Saaj Cupro Satin Orange Kurta Set",
+      "category": "Kurta Sets",
+      "bucket": "other_to_draft",
+      "units": 1,
+      "revenue": 22900
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Julie Cupro Satin Printed Wine Kurta with Farshi Salwar",
+      "category": "Kurta Sets",
+      "bucket": "other_to_draft",
+      "units": 1,
+      "revenue": 19900
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Angie Cupro Satin Printed Pink Co-ord Set with Scarf",
+      "category": "Kurta Sets",
+      "bucket": "other_to_draft",
+      "units": 1,
+      "revenue": 14900
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Nidha Supima Cotton Light Pink Co-ord Set",
+      "category": "Co-ord Sets",
+      "bucket": "online",
+      "units": 1,
+      "revenue": 11950
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Isola Cupro Satin Printed Yellow Co-Ord Set",
+      "category": "Co-ord Sets",
+      "bucket": "online",
+      "units": 1,
+      "revenue": 12900
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Piya Banarasi Fuchsia Kurta with Velvet Pants",
+      "category": "Kurta Sets",
+      "bucket": "online",
+      "units": 1,
+      "revenue": 30950
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Abeer Cupro Satin Yellow Lehenga",
+      "category": "Lehenga",
+      "bucket": "gift",
+      "units": 1,
+      "revenue": 69950
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Mulmul kissa Red Dupatta",
+      "category": "Dupatta",
+      "bucket": "retail_assist",
+      "units": 1,
+      "revenue": 4950
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Mulmul Taal Red Lehenga",
+      "category": "Lehenga",
+      "bucket": "retail_assist",
+      "units": 1,
+      "revenue": 64000
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Airavi Lurex Organza Champagne Anarkali Set",
+      "category": "Kurta Sets",
+      "bucket": "retail_assist",
+      "units": 1,
+      "revenue": 32900
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Mulmul Organza Khwab Purple Kurta",
+      "category": "Kurta",
+      "bucket": "app_to_draft",
+      "units": 1,
+      "revenue": 10050
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Suzanne Cupro Satin Printed Yellow Kaftan Set",
+      "category": "Kurta Sets",
+      "bucket": "gift",
+      "units": 1,
+      "revenue": 18900
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Taira Banarsi Purple Kurta Set",
+      "category": "Kurta Sets",
+      "bucket": "stylist",
+      "units": 1,
+      "revenue": 26900
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Mulmul Cupro Satin Printed Kaina Red Kurta",
+      "category": "Kurta",
+      "bucket": "stylist",
+      "units": 1,
+      "revenue": 10756
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Mulmul Organza Kaina Red Dupatta",
+      "category": "Dupatta",
+      "bucket": "stylist",
+      "units": 1,
+      "revenue": 4437
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Yaira Cupro Satin Fuchsia Kurta Set",
+      "category": "Kurta Sets",
+      "bucket": "draft_unclassified",
+      "units": 1,
+      "revenue": 23900
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Alora Wool Yellow Kurta with Salwar & Teal Blue Shawl",
+      "category": "Kurta Sets",
+      "bucket": "stylist",
+      "units": 1,
+      "revenue": 32950
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Aurel Wool Red Kurta with Farshi Salwar & Teal Blue Shawl",
+      "category": "Kurta Sets",
+      "bucket": "app",
+      "units": 1,
+      "revenue": 23950
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Sadie Supima Cotton Yellow Kurta with Farshi Salwar",
+      "category": "Kurta Sets",
+      "bucket": "stylist",
+      "units": 1,
+      "revenue": 19900
     }
   ],
   "bucketDaily": [
@@ -379287,7 +380405,61 @@
     {
       "date": "2027-01-02",
       "bucket": "app",
-      "revenue": 26900,
+      "revenue": 67700,
+      "orders": 3,
+      "newCustomers": 1,
+      "returningCustomers": 2,
+      "waived": 0
+    },
+    {
+      "date": "2027-01-02",
+      "bucket": "online",
+      "revenue": 177250,
+      "orders": 6,
+      "newCustomers": 2,
+      "returningCustomers": 4,
+      "waived": 0
+    },
+    {
+      "date": "2027-01-02",
+      "bucket": "stylist",
+      "revenue": 296103,
+      "orders": 14,
+      "newCustomers": 2,
+      "returningCustomers": 12,
+      "waived": 0
+    },
+    {
+      "date": "2027-01-02",
+      "bucket": "retail_assist",
+      "revenue": 334930,
+      "orders": 13,
+      "newCustomers": 13,
+      "returningCustomers": 0,
+      "waived": 0
+    },
+    {
+      "date": "2027-01-02",
+      "bucket": "other_to_draft",
+      "revenue": 42957,
+      "orders": 2,
+      "newCustomers": 0,
+      "returningCustomers": 2,
+      "waived": 0
+    },
+    {
+      "date": "2027-01-02",
+      "bucket": "gift",
+      "revenue": 26655,
+      "orders": 2,
+      "newCustomers": 1,
+      "returningCustomers": 1,
+      "waived": 62195
+    },
+    {
+      "date": "2027-01-02",
+      "bucket": "app_to_draft",
+      "revenue": 10050,
       "orders": 1,
       "newCustomers": 0,
       "returningCustomers": 1,
@@ -379295,11 +380467,11 @@
     },
     {
       "date": "2027-01-02",
-      "bucket": "online",
+      "bucket": "draft_unclassified",
       "revenue": 23900,
-      "orders": 2,
+      "orders": 1,
       "newCustomers": 0,
-      "returningCustomers": 2,
+      "returningCustomers": 1,
       "waived": 0
     }
   ],
@@ -396481,6 +397653,72 @@
       "stylist": "Kashish",
       "revenue": 52135,
       "orders": 1
+    },
+    {
+      "date": "2027-01-02",
+      "stylist": "Kritika",
+      "revenue": 89250,
+      "orders": 3
+    },
+    {
+      "date": "2027-01-02",
+      "stylist": "Siyal",
+      "revenue": 38529,
+      "orders": 2
+    },
+    {
+      "date": "2027-01-02",
+      "stylist": "Sherryl",
+      "revenue": 36800,
+      "orders": 1
+    },
+    {
+      "date": "2027-01-02",
+      "stylist": "Rashika",
+      "revenue": 31800,
+      "orders": 1
+    },
+    {
+      "date": "2027-01-02",
+      "stylist": "Sagrika",
+      "revenue": 27000,
+      "orders": 1
+    },
+    {
+      "date": "2027-01-02",
+      "stylist": "Mohali",
+      "revenue": 26900,
+      "orders": 1
+    },
+    {
+      "date": "2027-01-02",
+      "stylist": "Neha Bhatnagar",
+      "revenue": 18921,
+      "orders": 1
+    },
+    {
+      "date": "2027-01-02",
+      "stylist": "KAshish",
+      "revenue": 15193,
+      "orders": 1
+    },
+    {
+      "date": "2027-01-02",
+      "stylist": "Nidhi Singh",
+      "revenue": 5666,
+      "orders": 1
+    },
+    {
+      "date": "2027-01-02",
+      "stylist": "Muskan",
+      "revenue": 4315,
+      "orders": 1
+    },
+    {
+      "date": "2027-01-02",
+      "stylist": "Shivani",
+      "revenue": 1729,
+      "orders": 1
     }
   ],
   "storeDaily": [
@@ -412047,7 +413285,43 @@
       "store": "SUMMIT",
       "revenue": 13400,
       "orders": 1
+    },
+    {
+      "date": "2027-01-02",
+      "store": "JAIPUR",
+      "revenue": 182750,
+      "orders": 4
+    },
+    {
+      "date": "2027-01-02",
+      "store": "KOLKATA",
+      "revenue": 51450,
+      "orders": 3
+    },
+    {
+      "date": "2027-01-02",
+      "store": "PROMENADE",
+      "revenue": 50880,
+      "orders": 2
+    },
+    {
+      "date": "2027-01-02",
+      "store": "KALAGHODA",
+      "revenue": 22800,
+      "orders": 2
+    },
+    {
+      "date": "2027-01-02",
+      "store": "HYDERABAD",
+      "revenue": 21900,
+      "orders": 1
+    },
+    {
+      "date": "2027-01-02",
+      "store": "CHANDIGARH",
+      "revenue": 5150,
+      "orders": 1
     }
   ],
-  "mergedFrom": "2026-12-04 → 2027-01-02 IST"
+  "mergedFrom": "2027-01-01 → 2027-01-02 IST"
 }
